@@ -1,0 +1,1 @@
+# ternakemas_advertorial
