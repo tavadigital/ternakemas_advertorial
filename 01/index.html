@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kenapa Emas yang Saya Simpan 10 Tahun Jumlahnya Segitu-Gitu Aja | lenterawarga</title>
+<meta name="description" content="Cerita seorang karyawan 56 tahun yang baru sadar, setelah 10 tahun nabung emas, ada satu hal yang selama ini nggak pernah dia lakukan ke emasnya.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FDFBF7;
+    --ink:#2B2620;
+    --accent:#B5722E;
+    --accent-dark:#94592220;
+    --muted:#8A7F6D;
+    --border:#E8E1D4;
+    --card:#FFFDF9;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:19px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:'Playfair Display',serif;
+    line-height:1.25;
+    margin:0 0 0.5em;
+  }
+  a{color:var(--accent);}
+  img{max-width:100%;height:auto;display:block;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
+
+  /* HEADER — logo teks saja, tanpa menu navigasi apa pun */
+  .site-header{
+    padding:22px 0;
+    border-bottom:1px solid var(--border);
+  }
+  .wordmark{
+    font-family:'Playfair Display',serif;
+    font-weight:800;
+    font-size:26px;
+    color:var(--accent);
+    letter-spacing:-0.5px;
+  }
+
+  /* LAYOUT UTAMA */
+  .page{
+    display:grid;
+    grid-template-columns:720px 300px;
+    gap:60px;
+    align-items:start;
+    padding:44px 0 80px;
+  }
+
+  /* META ARTIKEL */
+  .rubrik-badge{
+    display:inline-block;
+    font-family:'Inter',sans-serif;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--accent);
+    border:1px solid var(--accent);
+    border-radius:3px;
+    padding:4px 10px;
+    margin-bottom:16px;
+  }
+  h1.headline{
+    font-size:clamp(28px,4vw,42px);
+    font-weight:700;
+    color:var(--ink);
+  }
+  .article-meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px 14px;
+    font-size:14px;
+    color:var(--muted);
+    margin:18px 0 30px;
+    padding-bottom:24px;
+    border-bottom:1px solid var(--border);
+  }
+  .article-meta span:not(:last-child)::after{
+    content:"·";
+    margin-left:14px;
+    color:var(--border);
+  }
+
+  .hero-img{
+    width:100%;
+    border-radius:2px;
+    margin-bottom:38px;
+  }
+  figcaption{
+    font-size:13px;
+    color:var(--muted);
+    margin-top:8px;
+    line-height:1.5;
+  }
+  figure{margin:32px 0;}
+  figure.portrait{max-width:480px;margin-left:auto;margin-right:auto;}
+
+  /* ARTIKEL */
+  article p{margin:0 0 22px;}
+  article h2.section-title{
+    font-size:22px;
+    margin:44px 0 18px;
+  }
+
+  blockquote.dialog{
+    margin:26px 0;
+    padding:2px 0 2px 20px;
+    border-left:3px solid var(--accent);
+    font-style:italic;
+    color:var(--ink);
+  }
+
+  /* KOMPONEN 3 TAHAP (Section 5) — bukan gambar, sesuai aturan B */
+  .steps{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:6px;
+    padding:28px 26px;
+    margin:30px 0;
+  }
+  .steps h3{
+    font-family:'Inter',sans-serif;
+    font-size:14px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:0.06em;
+    color:var(--muted);
+    margin-bottom:18px;
+  }
+  .step{
+    display:flex;
+    gap:16px;
+    padding:14px 0;
+    border-top:1px solid var(--border);
+  }
+  .step:first-of-type{border-top:none;}
+  .step-num{
+    font-family:'Playfair Display',serif;
+    font-weight:700;
+    font-size:22px;
+    color:var(--accent);
+    flex-shrink:0;
+    width:32px;
+  }
+  .step-text b{display:block;margin-bottom:2px;}
+  .steps .stat{
+    margin-top:20px;
+    padding-top:20px;
+    border-top:1px dashed var(--border);
+    font-size:16px;
+    color:var(--ink);
+  }
+  .steps .stat b{color:var(--accent);}
+
+  /* CTA INLINE */
+  .cta-wrap{text-align:center;margin:38px 0;}
+  a.cta{
+    display:inline-block;
+    background:var(--accent);
+    color:#fff;
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    font-size:17px;
+    text-decoration:none;
+    padding:16px 34px;
+    border-radius:4px;
+    transition:transform 0.15s ease;
+  }
+  a.cta:hover{transform:translateY(-1px);}
+  .cta-sub{
+    display:block;
+    font-size:13px;
+    color:var(--muted);
+    margin-top:10px;
+    font-style:italic;
+  }
+
+  /* TESTIMONI */
+  .testi{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-left:3px solid var(--accent);
+    border-radius:4px;
+    padding:18px 22px;
+    margin:18px 0;
+  }
+  .testi p{margin:0;font-style:italic;}
+  .testi cite{
+    display:block;
+    margin-top:10px;
+    font-style:normal;
+    font-size:14px;
+    color:var(--muted);
+  }
+
+  /* FAQ */
+  .faq{margin:28px 0;}
+  .faq details{
+    border-bottom:1px solid var(--border);
+    padding:16px 0;
+  }
+  .faq summary{
+    font-family:'Playfair Display',serif;
+    font-weight:700;
+    font-size:18px;
+    cursor:pointer;
+    list-style:none;
+  }
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::before{
+    content:"+";
+    color:var(--accent);
+    font-weight:700;
+    margin-right:10px;
+  }
+  .faq details[open] summary::before{content:"−";}
+  .faq p{margin-top:12px;margin-bottom:0;}
+
+  /* PRICE BOX */
+  .price-box{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:8px;
+    padding:30px 28px;
+    margin:30px 0;
+  }
+  .price-box .amount{
+    font-family:'Playfair Display',serif;
+    font-size:38px;
+    font-weight:800;
+    color:var(--accent);
+    margin:6px 0 2px;
+  }
+  .price-box .note{font-size:14px;color:var(--muted);margin-bottom:18px;}
+  .price-box ul{padding-left:20px;margin:0;}
+  .price-box li{margin-bottom:8px;}
+
+  .ps{
+    font-size:16px;
+    color:var(--muted);
+    font-style:italic;
+    border-top:1px solid var(--border);
+    padding-top:22px;
+    margin-top:36px;
+  }
+
+  /* BACA JUGA — mobile only */
+  .baca-juga{display:none;}
+  .baca-juga{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:6px;
+    padding:18px 20px;
+    margin:32px 0;
+  }
+  .baca-juga h4{
+    font-family:'Inter',sans-serif;
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:0.06em;
+    color:var(--muted);
+    margin:0 0 12px;
+  }
+  .baca-juga a{
+    display:block;
+    color:var(--ink);
+    text-decoration:none;
+    font-weight:600;
+    padding:8px 0;
+    border-top:1px solid var(--border);
+  }
+  .baca-juga a:first-of-type{border-top:none;}
+
+  /* SIDEBAR */
+  .sidebar h4{
+    font-family:'Inter',sans-serif;
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:0.06em;
+    color:var(--muted);
+    margin:0 0 16px;
+    padding-bottom:12px;
+    border-bottom:2px solid var(--ink);
+  }
+  a.pop{
+    display:block;
+    font-family:'Playfair Display',serif;
+    font-size:17px;
+    font-weight:600;
+    color:var(--ink);
+    text-decoration:none;
+    padding:16px 0;
+    border-bottom:1px solid var(--border);
+  }
+  a.pop:hover{color:var(--accent);}
+
+  /* KOMENTAR */
+  .komentar{margin-top:56px;padding-top:32px;border-top:1px solid var(--border);}
+  .komentar > h3{font-size:20px;margin-bottom:24px;}
+  .kom{
+    padding:16px 0;
+    border-top:1px solid var(--border);
+  }
+  .kom-head{
+    display:flex;
+    gap:10px;
+    align-items:baseline;
+    margin-bottom:6px;
+  }
+  .kom-name{font-weight:700;font-size:15px;}
+  .kom-time{font-size:13px;color:var(--muted);}
+  .kom-text{font-size:16px;margin-bottom:6px;}
+  .kom-like{font-size:13px;color:var(--muted);}
+  .kom.reply{margin-left:32px;padding-left:16px;border-left:2px solid var(--border);border-top:none;}
+
+  /* FOOTER — cuma wordmark + copyright */
+  footer{
+    border-top:1px solid var(--border);
+    padding:34px 0;
+    text-align:center;
+  }
+  footer .wordmark{font-size:20px;margin-bottom:8px;}
+  footer p{font-size:13px;color:var(--muted);margin:0;}
+
+  /* FLOATING CTA */
+  .go{
+    position:fixed;
+    left:0;right:0;bottom:0;
+    background:var(--ink);
+    color:#fff;
+    padding:14px 20px;
+    display:none;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    z-index:100;
+    box-shadow:0 -4px 16px rgba(0,0,0,0.15);
+  }
+  .go.show{display:flex;}
+  .go a.go-cta{
+    display:inline-block;
+    background:var(--accent);
+    color:#fff;
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    text-decoration:none;
+    border-radius:4px;
+    padding:12px 22px;
+    font-size:15px;
+    flex-shrink:0;
+  }
+  .go-text{font-size:14px;line-height:1.4;}
+  .go-text b{display:block;font-family:'Playfair Display',serif;font-size:16px;}
+  .x{
+    background:none;
+    border:none;
+    color:#fff;
+    opacity:0.6;
+    font-size:20px;
+    cursor:pointer;
+    padding:4px 8px;
+    line-height:1;
+  }
+  .x:hover{opacity:1;}
+
+  /* RESPONSIF */
+  @media (max-width:768px){
+    body{font-size:17px;}
+    .page{grid-template-columns:1fr;gap:0;padding-top:28px;}
+    .sidebar{display:none;}
+    .baca-juga{display:block;}
+    figure.portrait{max-width:100%;}
+  }
+
+  @media (max-width:380px){
+    .wrap{padding:0 16px;}
+    h1.headline{font-size:26px;}
+    .price-box{padding:22px 18px;}
+    .go{padding:12px 14px;}
+    .go-text{font-size:12px;}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    *{
+      animation-duration:0.001ms !important;
+      animation-iteration-count:1 !important;
+      transition-duration:0.001ms !important;
+      scroll-behavior:auto !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="wordmark">lenterawarga</div>
+  </div>
+</header>
+
+<div class="wrap page">
+
+<article>
+
+  <span class="rubrik-badge">Sosial</span>
+  <h1 class="headline">Kenapa Emas yang Saya Simpan 10 Tahun Jumlahnya Segitu-Gitu Aja, Sementara Teman Reuni yang Dulu Pas-Pasan Sekarang Duluan Pensiun (Ternyata Bukan karena Gajinya Lebih Besar)</h1>
+
+  <div class="article-meta">
+    <span>Ditulis oleh Hendra Wijaya, 56 tahun, karyawan swasta</span>
+    <span>berdasarkan pengalaman pribadi</span>
+    <span>12 menit membaca</span>
+  </div>
+
+  <img src="img/01-hero-reuni.webp" width="1600" height="900" class="hero-img" alt="Suasana reuni angkatan SMA di sebuah resto sederhana" loading="eager">
+  <figcaption style="margin-top:-30px;margin-bottom:38px;">Reuni angkatan SMA di sebuah resto sederhana pinggir kota — tempat percakapan biasa kadang mengubah cara pandang seseorang.</figcaption>
+
+  <p>Malam itu, reuni angkatan SMA kami yang ke-35, di sebuah resto sederhana di pinggir kota.</p>
+
+  <p>Saya duduk di sebelah Herman. Dulu, dia yang paling "biasa saja" di antara kita semua. Kalau ada patungan buat acara kelas, dia yang sering bilang, "Bulan ini agak ketat, gue nyusul ya."</p>
+
+  <p>Malam itu dia cerita, bulan lalu dia resign dari kerjaannya. Bukan di-PHK. Resign sendiri.</p>
+
+  <p>"Lah, terus makan apa, Her?" saya tanya, setengah bercanda.</p>
+
+  <p>Dia cuma senyum. "Emas gue yang kerja sekarang, Hen. Gue tinggal jalan-jalan."</p>
+
+  <p>Semua orang di meja ketawa, saya juga ikut ketawa. Tapi tangan saya yang lagi pegang gelas kopi, entah kenapa, jadi lebih erat pegangnya.</p>
+
+  <p>Karena saya juga nabung emas. Sudah 10 tahun.</p>
+
+  <p>Malam itu, di tengah suara obrolan teman-teman lama, saya diam-diam ngitung dalam hati. Berapa gram yang saya punya sekarang, dibanding waktu saya mulai dulu.</p>
+
+  <p>Angkanya hampir sama. Nyaris nggak nambah, itu pun sudah di luar hitungan kenaikan harga per gram.</p>
+
+  <p>Sepuluh tahun. Gaji saya lebih besar dari Herman. Posisi saya lebih tinggi. Tapi malam itu, dialah yang sudah bisa berhenti kerja duluan.</p>
+
+  <p>Saya pulang dengan senyum yang sama seperti waktu berangkat. Tapi di dalam mobil, sendirian, senyum itu hilang.</p>
+
+  <p>Saya bukan lagi Hendra yang dulu dianggap paling rapi ngatur keuangan di antara teman seangkatan.</p>
+
+  <p>Saya cuma orang yang keliatan baik-baik saja.</p>
+
+  <p>Malam itu juga, saya kirim pesan ke Herman. "Gue penasaran, lo ngapain ke emas lo, kok bisa gitu?"</p>
+
+  <p>Balasannya baru saya baca besok paginya. Dan setelah saya baca, semua yang saya pahami soal "nabung emas" selama 10 tahun ini, ternyata salah besar.</p>
+
+  <!-- SECTION 2 -->
+  <p>Sebenarnya, malam reuni itu bukan yang pertama kali saya merasa seperti itu. Cuma yang paling keras.</p>
+
+  <p>Tiga tahun lalu, tetangga depan renovasi rumahnya total, dua lantai, garasi baru. Saya bilang ke istri, "Rezeki orang beda-beda, yang penting kita cukup." Malam itu juga saya diam-diam buka aplikasi harga emas di HP. Bukan buat apa-apa. Cuma lihat. Terus taruh lagi.</p>
+
+  <figure>
+    <img src="img/02-malam-cek-hp.webp" width="1200" height="800" alt="Seorang pria berdiri sendirian di dekat jendela malam hari, memegang ponsel" loading="lazy">
+    <figcaption>Kebiasaan yang diam-diam berulang: buka aplikasi harga emas di tengah malam, lihat sebentar, lalu ditutup lagi.</figcaption>
+  </figure>
+
+  <p>Itu yang selalu saya lakukan tiap kali rasa nggak nyaman itu muncul. Lihat sebentar, taruh lagi.</p>
+
+  <p>Setahun berikutnya, anak sulung saya mulai kerja, dan cerita rencana ambil KPR dua tahun ke depan. Saya bangga, tentu saja. Tapi malam itu juga saya diam-diam menghitung, kalau nanti dia butuh bantuan DP, dari mana saya ambil.</p>
+
+  <p>Jawabannya selalu sama. Emas saya. Yang jumlahnya masih sama seperti tiga tahun sebelumnya.</p>
+
+  <p>Istri saya yang pertama kali menyuarakan apa yang selama ini cuma berputar di kepala saya sendiri.</p>
+
+  <p>Suatu malam, sambil lipat baju, dia tanya pelan, "Pah, dana pensiun kita udah cukup belum, sih? Bapak kan tinggal berapa tahun lagi kerja."</p>
+
+  <p>Saya jawab, "Cukup, Ma. Tenang aja."</p>
+
+  <p>Padahal saya sendiri nggak yakin sama jawaban saya sendiri.</p>
+
+  <p>Malam itu saya nggak bisa tidur. Saya cuma berbaring, menatap langit-langit kamar, ngitung ulang di kepala. Sisa tahun kerja saya. Kebutuhan setelah pensiun. Dan emas yang, kalau dijual sekarang, cuma cukup buat sebagian kecil dari semua itu.</p>
+
+  <p>Yang bikin nggak nyaman bukan angkanya. Yang bikin nggak nyaman adalah kenyataan bahwa saya, yang selalu dianggap paling hati-hati soal uang di keluarga, ternyata selama ini cuma menyimpan. Bukan menyiapkan.</p>
+
+  <p>Ada bedanya. Dan saya baru sadar bedanya itu di umur 56 tahun.</p>
+
+  <p>Bulan lalu, ibu saya masuk rumah sakit, dua minggu perawatan. Waktu bayar biayanya, saya sempat mikir, kalau ini terjadi lima tahun lagi, waktu saya sudah pensiun dan nggak ada gaji bulanan lagi, dari mana saya ambil.</p>
+
+  <p>Saya nggak cerita ini ke siapa pun. Nggak ke istri, apalagi ke anak-anak. Dari luar, hidup saya kelihatan cukup. Rumah milik sendiri, kendaraan ada, anak-anak mulai mandiri.</p>
+
+  <p>Tapi di dalam, ada hitungan yang terus jalan sendiri hampir tiap malam, dan setiap kali saya hitung ulang, dada saya sedikit sesak.</p>
+
+  <p>Jadi waktu Herman bilang malam itu dia sudah bisa berhenti kerja, itu bukan cuma soal iri sesaat.</p>
+
+  <p>Itu seperti seseorang menyalakan lampu di ruangan yang selama ini saya biarkan gelap, karena saya nggak berani lihat apa yang ada di dalamnya.</p>
+
+  <!-- SECTION 3 -->
+  <p>Sebelum saya cerita apa isi balasan Herman, saya harus jujur dulu. Bukan berarti saya belum pernah coba apa-apa sama sekali selama 10 tahun ini.</p>
+
+  <p>Saya coba reksadana, gara-gara direkomendasikan teman kantor. Setor rutin delapan bulan, terus pas butuh dana buat perbaikan atap rumah, saya cek, nilainya malah turun dari modal awal. Saya tarik semua, rugi lumayan. Sejak itu saya trauma sama kata "investasi."</p>
+
+  <p>Saya juga sempat ikut asuransi yang katanya sekalian investasi. Agen-nya bilang, "sekali bayar, dua manfaat, Pak." Lima tahun jalan, saya cek nilai tunainya, ternyata biaya administrasinya makan sebagian besar setoran saya. Saya tutup polisnya, rugi lebih dari separuh yang sudah disetor.</p>
+
+  <p>Deposito, saya coba juga. Amannya iya, tapi setelah dipotong pajak, kenaikannya kalah jauh dari kenaikan harga kebutuhan sehari hari. Uang saya "aman", tapi daya belinya diam diam menyusut tiap tahun.</p>
+
+  <p>Yang paling bikin saya deg degan sampai sekarang, dua tahun lalu, mantan rekan kerja ajak saya ikut program "investasi emas" lewat aplikasi yang dia bilang untungnya dua kali lipat dalam enam bulan. Saya sudah siapkan sebagian tabungan emas saya buat dicairkan dan dipindahkan ke sana.</p>
+
+  <p>Untung istri saya yang menahan. "Pah, coba tanya dulu, izinnya dari OJK ada nggak?" katanya.</p>
+
+  <p>Saya cari tahu, ternyata aplikasi itu belum lama kemudian ditutup otoritas, dan ratusan orang kehilangan uangnya. Kalau malam itu istri saya nggak nanya, mungkin sebagian tabungan 10 tahun saya sudah lenyap.</p>
+
+  <p>Sejak itu saya jadi dua kali lebih hati hati, tapi juga dua kali lebih pasrah. Saya pikir, ya sudah, mending emas saya simpan saja seperti biasa. Aman itu sudah cukup.</p>
+
+  <p>Sampai malam reuni itu, dan sampai saya baca balasan Herman keesokan paginya.</p>
+
+  <p>Kalau reksadana bisa turun, asuransi makan biaya sendiri, dan aplikasi investasi bisa bodong, lalu apa yang Herman lakukan ke emasnya, yang beda dari semua itu?</p>
+
+  <div class="baca-juga">
+    <h4>Baca Juga</h4>
+    <a href="#">Sebelum Ikut Investasi Apa Pun, Cek Dulu Izin OJK-nya — Ini Caranya</a>
+    <a href="#">5 Kesalahan Umum Saat Menyimpan Emas yang Bikin Nilainya Nggak Berkembang</a>
+  </div>
+
+  <!-- SECTION 4 -->
+  <p>Besok paginya, balasan Herman muncul di HP saya. Pendek saja.</p>
+
+  <p>"Gue juga awalnya nggak percaya, Hen. Ini bukan dari gue, ini dari Pak Darmawan, tangan kanan bos toko emas langganan keluarga gue dari almarhum bapak dulu. Coba lo telepon, biar dia yang jelasin langsung. Dia jarang mau cerita ini ke orang, tapi karena gue yang minta, dia mau."</p>
+
+  <p>Ada nomor telepon di bawahnya.</p>
+
+  <p>Saya telepon sore itu juga, setengah penasaran, setengah nggak percaya. Suara di seberang tenang, agak sepuh. Pak Darmawan, 61 tahun, sudah 27 tahun kerja menilai dan menaksir emas di sebuah toko lama di Jakarta.</p>
+
+  <figure>
+    <img src="img/04-telepon-toko-emas.webp" width="1200" height="800" alt="Seorang pria senior menelepon dari meja kerja di toko emas lama" loading="lazy">
+    <figcaption>Pak Darmawan, 61 tahun, sudah 27 tahun menilai dan menaksir emas di sebuah toko lama di Jakarta.</figcaption>
+  </figure>
+
+  <p>"Pak Hendra nabung emas berapa lama?" tanyanya.</p>
+
+  <p>"Sepuluh tahun, Pak."</p>
+
+  <p>Beliau diam sebentar. Terus bilang, pelan, "Boleh saya jujur? Ini yang jarang saya omongin ke pelanggan, soalnya toko juga untung kalau orang taunya cuma 'beli, simpan, nunggu harga naik.'"</p>
+
+  <p>Saya diam, dengerin.</p>
+
+  <p>"Emas Bapak itu nggak salah apa apa. Yang salah itu kepercayaan yang kita semua dikasih tahu dari dulu. Kita mikir, emas itu kayak sawah yang dipagerin rapi, ditinggal, terus suatu hari dipanen. Padahal sawah yang cuma dipagerin, tanpa pernah ditanemin ulang, itu ya cuma tanah kosong. Nggak ngasilin apa apa selain harga tanahnya doang yang naik turun ikut pasar."</p>
+
+  <p>"Emas itu logam, Pak. Logam nggak beranak sendiri. Yang bikin gram bertambah itu bukan dari nyimpen makin lama, tapi dari cara Bapak MEMUTAR sebagian kecilnya, secara berkala, dengan sistem yang benar. Bukan trading, bukan spekulasi. Cuma... digerakkan, bukan didiemin."</p>
+
+  <p>Saya kepikiran reksadana yang turun, asuransi yang biayanya makan setoran, deposito yang kalah sama inflasi.</p>
+
+  <p>Semua itu bukan solusinya. Karena semua itu masih di luar emas saya, sementara masalah sebenarnya ada di dalam emas saya sendiri, yang selama 10 tahun cuma saya "pagerin", bukan saya "tanemin ulang".</p>
+
+  <p>"Jadi gimana caranya, Pak?" tanya saya.</p>
+
+  <p>"Nah, itu yang mau saya certain," katanya. "Tapi Bapak harus paham dulu bedanya, baru nanti saya certain caranya."</p>
+
+  <!-- SECTION 5 -->
+  <p>"Gini, Pak, biar gampang," kata Pak Darmawan. "Bapak kalau ke pasar, lihat pedagang sayur, kan? Yang untung itu bukan yang modalnya paling gede, tapi yang muter modalnya paling sering. Modal lima ratus ribu, kalau diputer tiap hari, setahun bisa jalan ratusan kali. Modal lima juta yang cuma disimpen di laci, ya tetap lima juta."</p>
+
+  <p>"Emas sama, Pak. Bedanya, kita nggak jual putus kayak pedagang sayur. Kita cuma putar sebagian kecil, secara berkala, pakai pola tertentu. Bapak nggak perlu jual semua emas yang udah ada. Cukup sisihin sebagian, yang itu yang diputer."</p>
+
+  <p>"Polanya gimana, Pak?"</p>
+
+  <div class="steps">
+    <h3>Tiga Tahap yang Dijelaskan Pak Darmawan</h3>
+    <div class="step">
+      <span class="step-num">1</span>
+      <span class="step-text"><b>Nyisihkan</b>Bukan nabung asal beli, tapi menentukan porsi kecil yang memang dialokasikan untuk diputer, terpisah dari emas simpanan utama.</span>
+    </div>
+    <div class="step">
+      <span class="step-num">2</span>
+      <span class="step-text"><b>Konversi bertahap</b>Emas kecil itu digerakkan lewat siklus tertentu, bukan ditahan sampai harga naik doang.</span>
+    </div>
+    <div class="step">
+      <span class="step-num">3</span>
+      <span class="step-text"><b>Konsisten</b>Dijalankan tiap bulan, bukan sekali dua kali terus berhenti.</span>
+    </div>
+    <p class="stat">Menurut Pak Darmawan, pelanggan yang menjalankan ini rutin rata-rata menambah <b>8–15 gram per bulan</b> dari modal yang disisihkan — di luar kenaikan harga pasar, murni dari cara puternya.</p>
+  </div>
+
+  <p>"Banyak orang cuma jalanin satu dari tiga itu. Ada yang rajin nyisihin tapi nggak pernah diputer, ya balik lagi jadi barang nginep. Ada yang coba puter tapi nggak konsisten, jalan sebulan, berhenti tiga bulan, hasilnya nggak kerasa. Harus tiga-tiganya jalan bareng, baru gramnya keliatan nambah."</p>
+
+  <p>Saya tanya, dari pengalaman beliau dampingi pelanggan, berapa biasanya penambahannya.</p>
+
+  <p>"Beda-beda tergantung modal awal sama konsistensinya, Pak. Ini nggak ada di ajaran sekolah, Pak, apalagi di brosur bank. Saya belajar ini dari almarhum bapak saya, yang juga penaksir emas, tiga puluh tahun lalu. Sekarang saya tulis semua caranya, biar nggak ilang kalau saya udah nggak ada. Nanti saya kirimkan ke Bapak."</p>
+
+  <!-- SECTION 6 -->
+  <p>Saya nggak langsung percaya penuh. Jujur saja, setelah kejadian aplikasi investasi bodong dua tahun lalu, saya jadi orang yang paling gampang curiga soal apa pun yang berhubungan sama uang.</p>
+
+  <p>Jadi saya coba pelan-pelan. Bukan dari emas simpanan utama, saya sisihkan sebagian kecil saja dulu, sesuai yang Pak Darmawan bilang. Kalau ternyata nggak jalan, kerugiannya nggak akan berat.</p>
+
+  <p>Bulan pertama, jujur, hasilnya nggak seberapa. Saya jalanin tiga tahapnya, tapi masih ragu, masih setengah nunggu ada yang meleset. Saya belum cerita ke istri sama sekali.</p>
+
+  <p>Bulan kedua, saya cek ulang catatan saya. Gramnya nambah, kecil, tapi nyata. Bukan dari kenaikan harga pasar, saya hitung terpisah. Murni dari cara puternya.</p>
+
+  <p>Bulan ketiga, saya mulai lebih konsisten, dan penambahannya mulai kerasa. Saya masih belum berani bilang ke siapa-siapa. Takut kalau ternyata cuma kebetulan.</p>
+
+  <figure class="portrait">
+    <img src="img/06-istri-lipat-baju.webp" width="800" height="1200" alt="Seorang wanita melipat baju di kamar, seorang pria terlihat samar di pintu" loading="lazy">
+    <figcaption>Momen sederhana di rumah, ketika percakapan penting justru muncul di sela aktivitas sehari-hari.</figcaption>
+  </figure>
+
+  <p>Sampai suatu malam, istri saya lagi lipat baju lagi, kayak malam waktu dia nanya soal dana pensiun dulu. Kali ini dia yang berhenti, lihat saya lama, terus bilang, "Pah, akhir-akhir ini kok Bapak beda ya. Nggak kayak yang dulu, tiap malam mikirin sesuatu sendirian."</p>
+
+  <p>Saya baru cerita semuanya malam itu. Soal Herman, soal Pak Darmawan, soal tiga bulan saya diam-diam jalanin ini sendiri.</p>
+
+  <p>Dia diam sebentar, terus bilang, "Kenapa nggak cerita dari awal? Kirain Bapak ada masalah lain."</p>
+
+  <p>Itu yang paling nampol buat saya. Selama ini saya kira saya lagi melindungi dia dari kekhawatiran. Padahal saya cuma bikin dia khawatir dengan cara lain.</p>
+
+  <p>Bulan-bulan berikutnya, saya jalan terus. Nggak tiap bulan sama besar penambahannya, ada bulan yang cuma sedikit, tapi Pak Darmawan bilang itu wajar, yang penting nggak berhenti. Sampai akhir tahun itu, waktu anak saya benar-benar mulai proses KPR-nya, saya bisa bantu sebagian DP dari hasil puteran ini, tanpa harus mengusik emas simpanan utama yang dari dulu saya jaga.</p>
+
+  <p>Reuni angkatan berikutnya, saya duduk lagi di sebelah Herman. Kali ini saya yang cerita duluan, bukan lagi cuma dengerin.</p>
+
+  <p>Dia dengerin, terus ketawa. "Nah, gitu dong, Hen. Telat setahun, tapi lo nyampe juga."</p>
+
+  <p><em>Kalau Bapak/Ibu sekarang lagi ngerasa kayak saya dulu, mungkin ini waktunya cari tahu polanya juga.</em></p>
+
+  <div class="cta-wrap">
+    <a href="#checkout" class="cta">Pelajari Sistem yang Dipakai Pak Darmawan</a>
+    <span class="cta-sub">Panduan lengkap, bisa dipelajari sendiri di rumah</span>
+  </div>
+
+  <div class="baca-juga">
+    <h4>Baca Juga</h4>
+    <a href="#">Reuni SMA Bikin Pria 56 Tahun Ini Sadar 10 Tahun Nabung Emasnya Nggak Kemana-mana</a>
+    <a href="#">Cerita Pensiunan Guru yang Baru Sadar Uangnya Bisa "Bekerja" Sendiri</a>
+  </div>
+
+  <!-- SECTION 7 -->
+  <h2 class="section-title">Saya Bukan Satu-Satunya</h2>
+
+  <p>Setelah saya cerita pengalaman ini ke beberapa teman dekat, beberapa dari mereka coba juga, dan cerita balik ke saya.</p>
+
+  <div class="testi">
+    <p>"Saya kira sistem begini cuma buat orang yang masih muda, yang ngerti HP dan aplikasi macam-macam. Ternyata saya yang sudah pensiun tiga tahun ini pun bisa jalanin, nggak ribet. Yang penting rutin, bukan yang pinter teknologi."</p>
+    <cite>Pak Slamet, 63 tahun, pensiunan guru</cite>
+  </div>
+
+  <div class="testi">
+    <p>"Suami saya yang lebih dulu curiga ini investasi bodong kayak yang di berita-berita. Saya yang penasaran duluan coba, modalnya kecil kok, cuma sebagian kecil dari perhiasan simpanan saya. Setengah tahun jalan, suami saya malah yang sekarang ikut-ikutan."</p>
+    <cite>Ibu Warsiti, 59 tahun, ibu rumah tangga</cite>
+  </div>
+
+  <div class="testi">
+    <p>"Saya orangnya paling nggak sabaran soal duit, maunya cepat kelihatan hasilnya. Bulan pertama saya hampir nyerah karena hasilnya kecil. Untung saya lanjutin, karena ternyata memang butuh waktu buat kerasa. Sekarang saya yang sering ngingetin teman-teman arisan buat jangan buru-buru nyerah."</p>
+    <cite>Pak Agus, 51 tahun, pemilik toko bangunan</cite>
+  </div>
+
+  <h2 class="section-title">Yang Mungkin Bapak/Ibu Tanyakan</h2>
+
+  <div class="faq">
+    <details>
+      <summary>Ini trading emas, kan?</summary>
+      <p>Bukan. Nggak ada jual beli harian, nggak ada pantau grafik. Pak Darmawan sendiri yang paling anti sama istilah trading, karena itu beda konsep sama sistem yang beliau ajarkan.</p>
+    </details>
+    <details>
+      <summary>Modal saya kecil, apa tetap bisa?</summary>
+      <p>Bisa. Yang menentukan hasilnya bukan besar modal awal, tapi konsistensi menjalankan tiga tahapnya. Ibu Warsiti mulai dari modal yang kecil.</p>
+    </details>
+    <details>
+      <summary>Kalau saya sudah dekat pensiun atau sudah pensiun, apa masih ada gunanya?</summary>
+      <p>Justru banyak yang mulai di usia segini. Pak Slamet mulai setelah pensiun.</p>
+    </details>
+    <details>
+      <summary>Kenapa penaksir emas lain nggak pernah cerita soal ini?</summary>
+      <p>Kata Pak Darmawan sendiri, kebanyakan toko emas untungnya justru dari orang yang jual-beli terus-terusan tanpa sistem. Sistem yang bikin gram bertambah stabil, nggak selalu sejalan sama untung toko.</p>
+    </details>
+    <details>
+      <summary>Ini kedengarannya sederhana, kok baru sekarang ada yang cerita?</summary>
+      <p>Ini bukan hal baru. Pak Darmawan belajar dari almarhum bapaknya, 30 tahun lalu. Yang baru itu, ada yang mau menuliskannya biar orang lain bisa ikut jalanin.</p>
+    </details>
+  </div>
+
+  <div class="cta-wrap">
+    <a href="#checkout" class="cta">Pelajari Sistem yang Dipakai Pak Darmawan</a>
+    <span class="cta-sub">Panduan lengkap, bisa dipelajari sendiri di rumah</span>
+  </div>
+
+  <!-- SECTION 8 -->
+  <h2 class="section-title">Kalau Bapak/Ibu Tanya Berapa Biayanya</h2>
+
+  <p>Sebelum saya jawab, saya mau cerita dulu total yang sudah saya keluarkan selama 10 tahun coba cari cara "benerin" tabungan saya.</p>
+
+  <p>Reksadana yang rugi waktu saya tarik, sekitar dua juta. Asuransi yang saya tutup karena biaya administrasinya makan setoran, hampir empat juta hilang. Belum termasuk waktu dan tenaga saya coba baca-baca sendiri, ikut webinar berbayar yang ujungnya cuma teori, dan hampir kehilangan sebagian tabungan emas ke aplikasi yang untung istri saya cegah.</p>
+
+  <p>Kalau ditotal, lebih dari enam juta rupiah, dan bertahun-tahun waktu, saya habiskan buat cara-cara yang ternyata salah tempat.</p>
+
+  <p>Pak Darmawan sendiri, kalau Bapak/Ibu mau konsultasi langsung sama beliau di tokonya, biasanya beliau kenakan biaya jasa, karena waktu beliau memang terbatas. Tapi karena saya yang minta, dan karena beliau juga pengen lebih banyak orang seperti saya nggak kejebak cerita yang sama, beliau setuju nulis semuanya, lengkap sama panduan tiga tahapnya, jadi satu paket yang bisa dipelajari sendiri di rumah.</p>
+
+  <figure class="portrait">
+    <img src="img/11-mockup-panduan.webp" width="960" height="1200" alt="Panduan digital dipegang dan dibaca lewat tablet" loading="lazy">
+    <figcaption>Panduan yang bisa langsung diakses dan dipelajari sendiri di rumah.</figcaption>
+  </figure>
+
+  <p>Paketnya bukan cuma satu ebook. Ada panduan utama sistem tiga tahap tadi, ditambah tiga panduan pendamping lain yang beliau tulis bareng, soal langkah tujuh hari pertama, soal cara mulai dari modal kecil, sampai pendekatan yang sesuai kaidah syariah buat yang memang mencari itu.</p>
+
+  <div class="price-box">
+    <div class="note">Sekali bayar, akses langsung, dipelajari sendiri kapan pun</div>
+    <div class="amount">Rp147.000</div>
+    <ul>
+      <li>Panduan utama: sistem tiga tahap</li>
+      <li>Panduan langkah tujuh hari pertama</li>
+      <li>Panduan mulai dari modal kecil</li>
+      <li>Panduan pendekatan sesuai kaidah syariah</li>
+    </ul>
+  </div>
+
+  <p>Semua itu, harganya jauh di bawah biaya konsultasi langsung, jauh di bawah kerugian saya di reksadana, apalagi dibanding hampir hilangnya tabungan saya ke aplikasi bodong itu.</p>
+
+  <p>Satu hal yang perlu Bapak/Ibu tahu, halaman ini bukan halaman toko resmi. Ini cerita pribadi saya, dan Pak Darmawan cuma sanggup menjawab pertanyaan langsung dari pembaca dalam jumlah terbatas tiap bulannya, karena beliau masih kerja di toko juga. Jadi kalau memang tertarik, lebih baik jangan ditunda terlalu lama.</p>
+
+  <div class="cta-wrap">
+    <a href="#checkout" class="cta">Pelajari Sistem yang Dipakai Pak Darmawan</a>
+    <span class="cta-sub">Panduan lengkap, bisa dipelajari sendiri di rumah</span>
+  </div>
+
+  <!-- SECTION 9 -->
+  <h2 class="section-title">Sekarang Tinggal Dua Pilihan</h2>
+
+  <p>Pilihan pertama, tutup halaman ini. Emas tetap seperti sekarang, tersimpan rapi, tapi jumlahnya begitu saja lagi tahun depan, dan tahun depannya lagi. Pertanyaan istri soal dana pensiun, biaya kalau ada yang sakit mendadak, bantuan buat anak, semua itu tetap jadi hitungan yang jalan sendiri di kepala tiap malam.</p>
+
+  <p>Pilihan kedua, pelajari panduannya, coba jalankan tiga tahapnya pelan-pelan, sama seperti saya dulu.</p>
+
+  <p>Saya nggak tahu cerita Bapak/Ibu persis seperti apa. Tapi kalau ada bagian dari tulisan ini yang kerasa dekat, mungkin ini waktunya.</p>
+
+  <figure>
+    <img src="img/12-closing-rencana.webp" width="1200" height="800" alt="Sepasang suami istri duduk bersama melihat brosur perjalanan di meja dapur" loading="lazy">
+    <figcaption>Rencana yang dulu terasa jauh, kini mulai punya bentuk yang lebih nyata.</figcaption>
+  </figure>
+
+  <div class="cta-wrap">
+    <a href="#checkout" class="cta">Pelajari Sistem yang Dipakai Pak Darmawan</a>
+    <span class="cta-sub">Panduan lengkap, bisa dipelajari sendiri di rumah</span>
+  </div>
+
+  <p class="ps">P.S. Reuni angkatan kemarin, saya sudah nggak lagi diam-diam ngitung di kepala waktu ngobrol sama teman-teman lama. Dan bulan depan, untuk pertama kalinya, saya dan istri sedang rencanakan umroh berdua, dari hasil emas yang selama ini cuma "nginep".</p>
+
+  <!-- SECTION 10 — KOMENTAR -->
+  <div class="komentar" id="komentar">
+    <h3>Komentar (8)</h3>
+
+    <div class="kom">
+      <div class="kom-head"><span class="kom-name">Rudi H.</span><span class="kom-time">3 hari lalu</span></div>
+      <div class="kom-text">Ada yang udah coba belum? Masih ragu nih.</div>
+      <div class="kom-like">👍 5</div>
+    </div>
+
+    <div class="kom reply">
+      <div class="kom-head"><span class="kom-name">Dedi S.</span><span class="kom-time">2 hari lalu</span></div>
+      <div class="kom-text">Sama gan, awalnya jg ragu bgt. Tp abis jalanin 2 bln br kerasa emang, gk instan. Coba aja dulu modal kecil.</div>
+      <div class="kom-like">👍 9</div>
+    </div>
+
+    <div class="kom">
+      <div class="kom-head"><span class="kom-name">Sutanto W.</span><span class="kom-time">1 minggu lalu</span></div>
+      <div class="kom-text">Saya udah jalan 4 bulan. Bener kata Pak Hendra, bulan pertama emang kecil, tapi konsisten ternyata kuncinya. Anak saya yang tadinya paling skeptis malah sekarang ikutan tanya-tanya.</div>
+      <div class="kom-like">👍 23</div>
+    </div>
+
+    <div class="kom">
+      <div class="kom-head"><span class="kom-name">Wati S.</span><span class="kom-time">5 hari lalu</span></div>
+      <div class="kom-text">Saya beli awal Januari, sekarang malah ada bonus 3 ebook tambahan buat pembeli baru? Kok yang beli duluan nggak dapat, ya. Agak nggak adil sih, tapi ya sudahlah, isinya emang bagus.</div>
+      <div class="kom-like">👍 7</div>
+    </div>
+
+    <div class="kom">
+      <div class="kom-head"><span class="kom-name">Ratna D.</span><span class="kom-time">6 hari lalu</span></div>
+      <div class="kom-text">Prosesnya gimana ya setelah bayar? Langsung bisa dibaca?</div>
+      <div class="kom-like">👍 3</div>
+    </div>
+
+    <div class="kom reply">
+      <div class="kom-head"><span class="kom-name">Bambang K.</span><span class="kom-time">6 hari lalu</span></div>
+      <div class="kom-text">Iya Bu, langsung dikirim ke email, saya baca malam itu juga setelah bayar.</div>
+      <div class="kom-like">👍 11</div>
+    </div>
+
+    <div class="kom">
+      <div class="kom-head"><span class="kom-name">Yanto P.</span><span class="kom-time">2 minggu lalu</span></div>
+      <div class="kom-text">Awalnya beli buat saya sendiri, eh kepikiran, bapak mertua saya juga masih nyimpen emas dari jaman muda tanpa diapa-apain. Saya belikan juga satu buat beliau.</div>
+      <div class="kom-like">👍 19</div>
+    </div>
+
+    <div class="kom">
+      <div class="kom-head"><span class="kom-name">Herlina M.</span><span class="kom-time">4 hari lalu</span></div>
+      <div class="kom-text">Suami saya paling anti hal-hal begini, katanya kebanyakan cuma janji manis. Saya diam-diam beli sendiri, coba dulu 2 bulan. Sekarang giliran dia yang minta diajarin caranya.</div>
+      <div class="kom-like">👍 14</div>
+    </div>
+
+  </div>
+
+</article>
+
+<aside class="sidebar">
+  <h4>Trending</h4>
+  <a href="#" class="pop">Reuni SMA Bikin Pria 56 Tahun Ini Sadar 10 Tahun Nabung Emasnya Nggak Kemana-mana</a>
+  <a href="#" class="pop">5 Kesalahan Umum Saat Menyimpan Emas yang Bikin Nilainya Nggak Berkembang</a>
+  <a href="#" class="pop">Kenapa Deposito Kalah dari Inflasi? Ini Penjelasan Sederhananya</a>
+  <a href="#" class="pop">Cerita Pensiunan Guru yang Baru Sadar Uangnya Bisa "Bekerja" Sendiri</a>
+  <a href="#" class="pop">Sebelum Ikut Investasi Apa Pun, Cek Dulu Izin OJK-nya — Ini Caranya</a>
+</aside>
+
+</div>
+
+<footer>
+  <div class="wordmark">lenterawarga</div>
+  <p>&copy; 2026 Lentera Warga. Semua hak dilindungi.</p>
+</footer>
+
+<div class="go" id="floatingCta">
+  <div class="go-text"><b>Sistem 3 Tahap dari Pak Darmawan</b>Panduan lengkap, dipelajari sendiri di rumah</div>
+  <a href="#checkout" class="go-cta">Pelajari</a>
+  <button class="x" id="closeGo" aria-label="Tutup">&times;</button>
+</div>
+
+<script>
+(function(){
+  var floatingCta = document.getElementById('floatingCta');
+  var closeBtn = document.getElementById('closeGo');
+  var firstCta = document.querySelector('article .cta-wrap a.cta');
+  var komentarSection = document.getElementById('komentar');
+  var closedByUser = false;
+  var inKomentar = false;
+
+  closeBtn.addEventListener('click', function(){
+    closedByUser = true;
+    floatingCta.classList.remove('show');
+  });
+
+  if ('IntersectionObserver' in window && firstCta){
+    var ctaObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (closedByUser || inKomentar) return;
+        if (entry.boundingClientRect.top < 0){
+          floatingCta.classList.add('show');
+        } else {
+          floatingCta.classList.remove('show');
+        }
+      });
+    }, { threshold: 0 });
+    ctaObserver.observe(firstCta);
+
+    if (komentarSection){
+      var komentarObserver = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          inKomentar = entry.isIntersecting;
+          if (inKomentar){
+            floatingCta.classList.remove('show');
+          }
+        });
+      }, { threshold: 0 });
+      komentarObserver.observe(komentarSection);
+    }
+  }
+})();
+</script>
+
+</body>
+</html>
