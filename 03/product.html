@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ternak Emas — Panduan yang Dipakai Bu Endang | Warta Bunda</title>
+<meta name="description" content="Panduan lengkap sistem tiga tahap: nyisihkan, putar bertahap, dan jalankan konsisten. Sekali bayar, akses langsung.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FDFBF7;
+    --ink:#2B2620;
+    --accent:#B5722E;
+    --muted:#8A7F6D;
+    --border:#E8E1D4;
+    --card:#FFFDF9;
+  }
+  *{box-sizing:border-box;min-width:0;}
+  html{overflow-x:hidden;}
+  body{
+    margin:0;
+    max-width:100%;
+    overflow-x:hidden;
+    overflow-wrap:break-word;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:19px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.25;margin:0 0 0.5em;}
+  a{color:var(--accent);}
+  img{max-width:100%;height:auto;display:block;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
+
+  .site-header{padding:22px 0;border-bottom:1px solid var(--border);}
+  .wordmark{font-family:'Playfair Display',serif;font-weight:800;font-size:26px;color:var(--accent);letter-spacing:-0.5px;}
+
+  /* ============ HERO ============ */
+  .hero{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    grid-template-areas:
+      "eyebrow"
+      "title"
+      "subjudul"
+      "gallery"
+      "benefits"
+      "panel";
+    gap:20px;
+    padding:36px 0 50px;
+    min-width:0;
+  }
+  .eyebrow{grid-area:eyebrow;}
+  .eyebrow span{
+    display:inline-block;
+    font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;
+    color:var(--accent);border:1px solid var(--accent);border-radius:3px;padding:4px 10px;
+  }
+  .hero h1{grid-area:title;font-size:clamp(28px,4vw,40px);}
+  .hero .subjudul{grid-area:subjudul;font-size:18px;color:var(--muted);margin:0;}
+
+  /* galeri */
+  .gallery{grid-area:gallery;min-width:0;}
+  .gallery-main{
+    border:1px solid var(--border);
+    border-radius:6px;
+    overflow:hidden;
+    background:var(--card);
+    margin-bottom:12px;
+  }
+  .gallery-main img{width:100%;aspect-ratio:4/5;object-fit:cover;}
+  .gallery-thumbs{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px;min-width:0;-webkit-overflow-scrolling:touch;}
+  .thumb{
+    flex:0 0 auto;
+    width:64px;height:80px;
+    border:2px solid transparent;
+    border-radius:4px;
+    overflow:hidden;
+    padding:0;background:none;cursor:pointer;
+  }
+  .thumb img{width:100%;height:100%;object-fit:cover;}
+  .thumb.active{border-color:var(--accent);}
+
+  .benefits{grid-area:benefits;}
+  .benefits ul{margin:0;padding-left:20px;}
+  .benefits li{margin-bottom:10px;font-size:17px;}
+
+  .panel{grid-area:panel;}
+  .panel-inner{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:8px;
+    padding:26px 24px;
+  }
+  .panel .note{font-size:14px;color:var(--muted);margin-bottom:16px;}
+  .panel .amount{font-family:'Playfair Display',serif;font-size:36px;font-weight:800;color:var(--accent);margin-bottom:18px;}
+  .panel ul{padding-left:20px;margin:0 0 22px;}
+  .panel li{margin-bottom:8px;font-size:16px;}
+  a.cta{
+    display:block;text-align:center;
+    background:var(--accent);color:#fff;
+    font-family:'Inter',sans-serif;font-weight:700;font-size:17px;
+    text-decoration:none;padding:16px 28px;border-radius:4px;
+    transition:transform 0.15s ease;
+  }
+  a.cta:hover{transform:translateY(-1px);}
+  .panel .assurance{font-size:13px;color:var(--muted);text-align:center;margin-top:12px;}
+
+  @media (min-width:1024px){
+    .hero{
+      grid-template-columns:minmax(0,540px) minmax(0,1fr);
+      grid-template-areas:
+        "gallery eyebrow"
+        "gallery title"
+        "gallery subjudul"
+        "gallery benefits"
+        "gallery panel";
+      gap:20px 60px;
+      align-items:start;
+    }
+    .gallery-main img{aspect-ratio:4/5;}
+    .panel{position:sticky;top:24px;}
+  }
+
+  /* ============ BODY SECTIONS ============ */
+  .content{padding:20px 0 60px;}
+  .split{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    grid-template-areas:"stitle" "simg" "stext";
+    gap:18px;
+    padding:36px 0;
+    border-bottom:1px solid var(--border);
+    min-width:0;
+  }
+  .split h2{grid-area:stitle;font-size:24px;}
+  .split .simg{grid-area:simg;}
+  .split .simg img{border-radius:6px;border:1px solid var(--border);}
+  .split .stext{grid-area:stext;}
+  .split .stext p{margin:0;}
+
+  @media (min-width:900px){
+    .split{
+      grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+      grid-template-areas:
+        "simg stitle"
+        "simg stext";
+      gap:10px 50px;
+      align-items:center;
+    }
+    .split.rev{
+      grid-template-areas:
+        "stitle simg"
+        "stext simg";
+    }
+    .split.rev .simg{grid-row:1 / 3;}
+    .split .simg{grid-row:1 / 3;}
+  }
+
+  .single{
+    max-width:720px;margin:0 auto;
+    padding:40px 0;text-align:center;
+  }
+  .single h2{font-size:24px;}
+  .single p{color:var(--muted);}
+
+  /* ============ PENUTUP ============ */
+  .penutup{
+    max-width:640px;margin:0 auto;
+    text-align:center;padding:50px 0 70px;
+  }
+  .penutup h2{font-size:28px;}
+  .penutup p{margin-bottom:28px;}
+  .penutup .cta{display:inline-block;padding:16px 34px;}
+
+  footer{border-top:1px solid var(--border);padding:34px 0;text-align:center;}
+  footer .wordmark{font-size:20px;margin-bottom:8px;}
+  footer p{font-size:13px;color:var(--muted);margin:0;}
+
+  /* floating cta mobile */
+  .go{
+    position:fixed;left:0;right:0;bottom:0;
+    background:var(--ink);color:#fff;
+    padding:14px 20px;
+    display:none;align-items:center;justify-content:space-between;gap:16px;
+    z-index:100;box-shadow:0 -4px 16px rgba(0,0,0,0.15);
+  }
+  .go.show{display:flex;}
+  @media (min-width:1024px){ .go{display:none !important;} }
+  .go-text{font-size:14px;line-height:1.4;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .go-text b{display:block;font-family:'Playfair Display',serif;font-size:16px;}
+  a.go-cta{
+    display:inline-block;background:var(--accent);color:#fff;
+    font-family:'Inter',sans-serif;font-weight:700;text-decoration:none;
+    border-radius:4px;padding:12px 22px;font-size:15px;flex-shrink:0;
+    white-space:nowrap;
+  }
+  .x{background:none;border:none;color:#fff;opacity:0.6;font-size:20px;cursor:pointer;padding:4px 8px;line-height:1;flex-shrink:0;}
+  .x:hover{opacity:1;}
+
+  @media (max-width:768px){
+    body{font-size:17px;}
+  }
+  @media (max-width:380px){
+    .wrap{padding:0 16px;}
+    .hero h1{font-size:26px;}
+    .panel-inner{padding:20px 18px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation-duration:0.001ms !important;animation-iteration-count:1 !important;transition-duration:0.001ms !important;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap"><div class="wordmark">Warta Bunda</div></div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+
+    <div class="eyebrow"><span>Panduan Digital</span></div>
+
+    <h1>Ternak Emas — Panduan yang Dipakai Bu Endang</h1>
+
+    <p class="subjudul">Sistem tiga tahap untuk memutar sebagian kecil emas Ibu secara berkala — nyisihkan, konversi bertahap, dan jalankan konsisten. Sekali bayar, akses langsung, dipelajari sendiri di rumah.</p>
+
+    <div class="gallery">
+      <div class="gallery-main">
+        <img id="galMain" src="img/mockup-ebook.webp" width="960" height="1200" alt="Panduan digital Ternak Emas">
+      </div>
+      <div class="gallery-thumbs">
+        <button class="thumb active" data-src="img/mockup-ebook.webp" aria-label="Lihat mockup panduan">
+          <img src="img/mockup-ebook.webp" width="960" height="1200" alt="">
+        </button>
+        <button class="thumb" data-src="img/pg-preview-konsep.webp" aria-label="Lihat preview konsep utama">
+          <img src="img/pg-preview-konsep.webp" width="960" height="1200" alt="">
+        </button>
+        <button class="thumb" data-src="img/pg-preview-bonus1-toc.webp" aria-label="Lihat preview bonus 1">
+          <img src="img/pg-preview-bonus1-toc.webp" width="960" height="1200" alt="">
+        </button>
+        <button class="thumb" data-src="img/pg-preview-bonus2-toc.webp" aria-label="Lihat preview bonus 2">
+          <img src="img/pg-preview-bonus2-toc.webp" width="960" height="1200" alt="">
+        </button>
+        <button class="thumb" data-src="img/pg-preview-bonus3-toc.webp" aria-label="Lihat preview bonus 3">
+          <img src="img/pg-preview-bonus3-toc.webp" width="960" height="1200" alt="">
+        </button>
+      </div>
+    </div>
+
+    <div class="benefits">
+      <ul>
+        <li>Panduan utama: cara memisahkan emas simpanan dari emas yang diputar</li>
+        <li>Bonus — tujuh hari langkah pertama, dipandu bertahap</li>
+        <li>Bonus — cara menjaga kepercayaan di tiap transaksi</li>
+        <li>Bonus — pendekatan sesuai kaidah syariah</li>
+      </ul>
+    </div>
+
+    <div class="panel">
+      <div class="panel-inner">
+        <div class="note">Sekali bayar, akses langsung, dipelajari sendiri kapan pun</div>
+        <div class="amount">Rp147.000</div>
+        <ul>
+          <li>Panduan utama: sistem tiga tahap</li>
+          <li>Bonus: tujuh hari langkah pertama</li>
+          <li>Bonus: menjaga kepercayaan di tiap transaksi</li>
+          <li>Bonus: pendekatan sesuai kaidah syariah</li>
+        </ul>
+        <a href="#checkout" class="cta">Mulai Pelajari Panduannya</a>
+        <div class="assurance">Akses dikirim langsung ke email setelah pembayaran</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="wrap content">
+
+  <div class="split" id="panelObserverAnchor">
+    <h2>Cara Bu Endang Memisahkan Emas Simpanan dari Emas yang Diputar</h2>
+    <div class="simg"><img src="img/pg-preview-konsep.webp" width="960" height="1200" alt="Preview halaman panduan utama tentang konsep memisahkan emas simpanan dan emas kerja" loading="lazy"></div>
+    <div class="stext">
+      <p>Panduan utama menjelaskan konsep memisahkan emas Ibu jadi dua bagian: emas yang tetap disimpan sebagai cadangan jangka panjang, dan porsi kecil yang khusus diputar secara berkala. Bagian yang disimpan tidak pernah diusik — ini fondasi yang menjaga rasa aman. Bagian yang diputar itulah yang dijalankan lewat tiga tahap: nyisihkan, konversi bertahap, dan konsisten dijalankan tiap bulan, lengkap dengan checklist supaya setiap transaksi tetap aman dan bisa dipertanggungjawabkan.</p>
+    </div>
+  </div>
+
+  <div class="split rev">
+    <h2>Bonus 1 — Tujuh Hari Langkah Pertama</h2>
+    <div class="simg"><img src="img/pg-preview-bonus1-toc.webp" width="960" height="1200" alt="Daftar isi bonus panduan tujuh hari langkah pertama" loading="lazy"></div>
+    <div class="stext">
+      <p>Supaya Ibu nggak bingung mulai dari mana, ada panduan tujuh hari yang memandu langkah demi langkah di awal — mulai dari menyiapkan identitas yang bisa dipercaya, mengenali harga pasar, sampai latihan menjalankan siklus pertama dengan tenang, satu langkah per hari.</p>
+    </div>
+  </div>
+
+  <div class="split">
+    <h2>Bonus 2 — Menjaga Kepercayaan di Tiap Transaksi</h2>
+    <div class="simg"><img src="img/pg-preview-bonus2-toc.webp" width="960" height="1200" alt="Daftar isi bonus panduan menjaga kepercayaan saat bertransaksi" loading="lazy"></div>
+    <div class="stext">
+      <p>Bagian ini membahas cara membangun kepercayaan waktu Ibu berinteraksi dengan orang lain dalam siklus emas kerja — mulai dari cara menjelaskan dengan jujur, menjawab pertanyaan yang biasanya muncul, sampai menjaga proses tetap rapi dan bisa dipercaya dari awal sampai akhir.</p>
+    </div>
+  </div>
+
+  <div class="split rev">
+    <h2>Bonus 3 — Pendekatan Sesuai Kaidah Syariah</h2>
+    <div class="simg"><img src="img/pg-preview-bonus3-toc.webp" width="960" height="1200" alt="Daftar isi bonus panduan pendekatan sesuai kaidah syariah" loading="lazy"></div>
+    <div class="stext">
+      <p>Buat Ibu yang memang mencari pendekatan yang sesuai kaidah syariah, ada panduan khusus soal dinar sebagai alternatif, aturan transaksi yang sesuai syariat, sampai checklist supaya setiap transaksi tetap halal dan berkah.</p>
+    </div>
+  </div>
+
+  <div class="single">
+    <h2>Kenapa Ini Beda dari yang Pernah Ibu Coba</h2>
+    <p>Ini bukan soal pantau grafik atau nebak arah harga besok. Semua dijelaskan berdasarkan pengalaman Bu Endang mendampingi banyak orang selama bertahun-tahun, lengkap dengan checklist keamanan di tiap langkah, supaya Ibu bisa jalanin dengan tenang, secara bertahap, sesuai ritme masing-masing.</p>
+  </div>
+
+</div>
+
+<div class="penutup">
+  <h2>Sudah Waktunya Emasnya Ikut Bekerja</h2>
+  <p>Selama emas cuma disimpan, jumlahnya tetap begitu tahun depan, dan tahun depannya lagi. Panduan ini disusun supaya langkah pertamanya nggak terasa berat — dipelajari sendiri, secukupnya, sesuai ritme Ibu.</p>
+  <a href="#checkout" class="cta">Mulai Pelajari Panduannya</a>
+</div>
+
+<footer>
+  <div class="wordmark">Warta Bunda</div>
+  <p>&copy; 2026 Warta Bunda. Seluruh hak cipta dilindungi.</p>
+</footer>
+
+<div class="go" id="floatingCta">
+  <div class="go-text"><b>Ternak Emas</b>Rp147.000 · akses langsung</div>
+  <a href="#checkout" class="go-cta">Pelajari</a>
+  <button class="x" id="closeGo" aria-label="Tutup">&times;</button>
+</div>
+
+<script>
+(function(){
+  var thumbs = document.querySelectorAll('.thumb');
+  var main = document.getElementById('galMain');
+  thumbs.forEach(function(t){
+    t.addEventListener('click', function(){
+      main.src = t.getAttribute('data-src');
+      thumbs.forEach(function(o){ o.classList.remove('active'); });
+      t.classList.add('active');
+    });
+  });
+
+  var floatingCta = document.getElementById('floatingCta');
+  var closeBtn = document.getElementById('closeGo');
+  var panel = document.querySelector('.panel');
+  var closedByUser = false;
+
+  closeBtn.addEventListener('click', function(){
+    closedByUser = true;
+    floatingCta.classList.remove('show');
+  });
+
+  if ('IntersectionObserver' in window && panel){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (closedByUser) return;
+        if (window.innerWidth >= 1024){
+          floatingCta.classList.remove('show');
+          return;
+        }
+        if (!entry.isIntersecting){
+          floatingCta.classList.add('show');
+        } else {
+          floatingCta.classList.remove('show');
+        }
+      });
+    }, { threshold: 0 });
+    obs.observe(panel);
+  }
+})();
+</script>
+
+</body>
+</html>

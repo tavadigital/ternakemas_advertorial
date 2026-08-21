@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delapan Tahun Menyimpan Emas, Tapi Gramnya Segitu-Gitu Saja — Warta Bunda</title>
+<meta name="description" content="Cerita seorang ibu rumah tangga yang akhirnya paham kenapa emasnya tidak pernah bertambah selama delapan tahun, dan apa yang berbeda dari cara teman arisannya.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FAF7F2;
+    --text:#2B2420;
+    --text-muted:#6B6058;
+    --accent:#8B4A2F;
+    --accent-soft:#9C6B30;
+    --border:#E4DDD3;
+    --card-bg:#FFFFFF;
+  }
+
+  *{box-sizing:border-box;min-width:0;}
+  html{scroll-behavior:smooth;overflow-x:hidden;}
+  body{
+    margin:0;
+    max-width:100%;
+    overflow-x:hidden;
+    overflow-wrap:break-word;
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',sans-serif;
+    font-size:19px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--accent);}
+  h1,h2,h3{font-family:'Playfair Display',serif;font-weight:700;line-height:1.25;color:var(--text);}
+
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
+
+  /* ---------- HEADER ---------- */
+  .site-head{padding:28px 0;text-align:center;border-bottom:1px solid var(--border);}
+  .logo{font-family:'Playfair Display',serif;font-weight:700;font-size:28px;color:var(--text);letter-spacing:.5px;}
+  .tagline{font-size:13px;color:var(--text-muted);margin-top:4px;}
+
+  /* ---------- LAYOUT ---------- */
+  main.layout{
+    display:grid;
+    grid-template-columns:720px 300px;
+    gap:40px;
+    max-width:1060px;
+    width:100%;
+    margin:0 auto;
+    padding:40px 24px 60px;
+    align-items:start;
+  }
+
+  /* ---------- ARTICLE HEAD ---------- */
+  .eyebrow{
+    display:inline-block;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--accent-soft);
+    border-bottom:2px solid var(--accent-soft);
+    padding-bottom:2px;
+    margin-bottom:16px;
+  }
+  h1.title{font-size:34px;margin:0 0 14px;}
+  .deck{font-family:'Playfair Display',serif;font-style:italic;font-size:19px;color:var(--text-muted);margin:0 0 20px;font-weight:600;}
+  .meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px 10px;
+    font-size:14px;
+    color:var(--text-muted);
+    padding-bottom:20px;
+    margin-bottom:24px;
+    border-bottom:1px solid var(--border);
+  }
+  .meta b{color:var(--text);font-weight:600;}
+
+  /* ---------- FIGURES ---------- */
+  .figure{margin:28px 0;}
+  .figure img{border-radius:2px;}
+  .figure.portrait img{max-width:480px;margin:0 auto;}
+  .cap{font-size:13.5px;color:var(--text-muted);margin-top:8px;font-style:italic;text-align:center;}
+
+  /* ---------- BODY TEXT ---------- */
+  article p{margin:0 0 22px;}
+  article h2{font-size:25px;margin:44px 0 18px;}
+  article h3{font-size:19px;margin:32px 0 12px;color:var(--accent);}
+
+  blockquote.pull{
+    margin:32px 0;
+    padding:4px 0 4px 22px;
+    border-left:3px solid var(--accent);
+    font-family:'Playfair Display',serif;
+    font-style:italic;
+    font-size:21px;
+    color:var(--text);
+  }
+  blockquote.pull span{display:block;font-family:'Inter',sans-serif;font-style:normal;font-size:13px;color:var(--text-muted);margin-top:8px;}
+
+  /* ---------- 3-STEP COMPONENT ---------- */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:30px 0;}
+  .step{background:var(--card-bg);border:1px solid var(--border);border-radius:6px;padding:20px 18px;}
+  .step .n{font-family:'Playfair Display',serif;font-weight:700;font-size:26px;color:var(--accent-soft);margin-bottom:8px;}
+  .step h4{font-size:16.5px;margin:0 0 8px;font-weight:600;}
+  .step p{font-size:15.5px;margin:0;color:var(--text-muted);line-height:1.6;}
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testi-wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px 0 34px;}
+  .testi-card{background:var(--card-bg);border:1px solid var(--border);border-radius:6px;padding:18px;}
+  .testi-card p.q{font-size:15.5px;font-style:italic;margin:0 0 12px;line-height:1.6;}
+  .testi-card p.who{font-size:13.5px;color:var(--text-muted);margin:0;font-weight:600;}
+
+  /* ---------- FAQ ---------- */
+  .faq{margin:20px 0 34px;}
+  .qa{padding:16px 0;border-bottom:1px solid var(--border);}
+  .qa p.q{font-weight:600;margin:0 0 8px;font-size:17px;}
+  .qa p.a{margin:0;color:var(--text-muted);font-size:16.5px;}
+
+  /* ---------- CTA INLINE ---------- */
+  .cta-wrap{text-align:center;margin:34px 0;}
+  a.cta{
+    display:inline-block;
+    background:var(--accent);
+    color:#fff;
+    font-weight:600;
+    font-size:16.5px;
+    padding:15px 30px;
+    border-radius:4px;
+    text-decoration:none;
+  }
+  a.cta:hover{background:var(--accent-soft);}
+
+  /* ---------- BACA JUGA (mobile only) ---------- */
+  .bj{display:none;background:var(--card-bg);border:1px solid var(--border);border-radius:6px;padding:16px 18px;margin:26px 0;}
+  .bj p.h{font-size:13px;text-transform:uppercase;letter-spacing:.05em;font-weight:600;color:var(--accent-soft);margin:0 0 10px;}
+  .bj ul{list-style:none;margin:0;padding:0;}
+  .bj li{padding:8px 0;border-top:1px solid var(--border);}
+  .bj li:first-child{border-top:none;}
+  .bj a{color:var(--text);text-decoration:none;font-size:15.5px;line-height:1.4;display:block;}
+  .bj a:hover{color:var(--accent);}
+
+  /* ---------- SIDEBAR ---------- */
+  aside.side{position:static;}
+  aside.side h2{font-size:16px;margin:0 0 16px;font-family:'Inter',sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);font-weight:600;}
+  .pop-list{list-style:none;margin:0;padding:0;}
+  .pop-list li{padding:14px 0;border-top:1px solid var(--border);}
+  .pop-list li:first-child{border-top:none;}
+  a.pop{color:var(--text);text-decoration:none;font-size:15.5px;line-height:1.45;display:block;font-weight:500;}
+  a.pop:hover{color:var(--accent);}
+
+  /* ---------- COMMENTS ---------- */
+  .komlist{margin-top:40px;padding-top:30px;border-top:1px solid var(--border);}
+  .komlist h2{font-size:21px;margin:0 0 22px;}
+  .kom{padding:16px 0;border-bottom:1px solid var(--border);display:flex;gap:12px;}
+  .kom.reply{margin-left:44px;padding-left:16px;border-left:2px solid var(--border);}
+  .avt{
+    flex-shrink:0;width:36px;height:36px;border-radius:50%;
+    background:var(--accent-soft);color:#fff;font-size:13px;font-weight:600;
+    display:flex;align-items:center;justify-content:center;font-family:'Inter',sans-serif;
+  }
+  .kbody{flex:1;}
+  .kname{font-size:14.5px;font-weight:600;margin:0 0 3px;}
+  .ktime{font-size:12.5px;color:var(--text-muted);font-weight:400;margin-left:6px;}
+  .ktext{font-size:16px;margin:4px 0 8px;line-height:1.6;}
+  .klike{font-size:13px;color:var(--text-muted);}
+
+  /* ---------- FLOATING CTA ---------- */
+  .go{
+    position:fixed;left:0;right:0;bottom:0;
+    background:var(--text);color:#fff;
+    padding:clamp(10px,3vw,14px) clamp(12px,4vw,20px);
+    display:none;
+    align-items:center;justify-content:center;gap:clamp(8px,2.5vw,16px);
+    z-index:50;
+    box-shadow:0 -4px 16px rgba(0,0,0,.15);
+  }
+  .go.show{display:flex;}
+  .go.hide-in-comments,.go.closed{display:none!important;}
+  .go a.gocta{
+    display:inline-block;background:var(--accent);color:#fff;font-weight:600;
+    font-size:clamp(12.5px,3.4vw,15px);
+    padding:clamp(8px,2.2vw,11px) clamp(14px,4vw,22px);
+    border-radius:4px;text-decoration:none;
+    white-space:nowrap;flex-shrink:0;
+  }
+  .go a.gocta:hover{background:var(--accent-soft);}
+  .go button.x{
+    background:none;border:none;color:#fff;
+    font-size:clamp(16px,4vw,20px);
+    cursor:pointer;line-height:1;padding:4px 6px;opacity:.7;flex-shrink:0;
+  }
+  .go button.x:hover{opacity:1;}
+  .go span.gotxt{
+    font-size:clamp(11px,3vw,14.5px);
+    color:rgba(255,255,255,.85);
+    display:none;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    flex:1 1 auto;min-width:0;
+  }
+
+  /* ---------- FOOTER ---------- */
+  .site-foot{text-align:center;padding:36px 24px 90px;color:var(--text-muted);font-size:13.5px;border-top:1px solid var(--border);margin-top:20px;}
+  .site-foot .flogo{font-family:'Playfair Display',serif;font-weight:700;font-size:18px;color:var(--text);margin-bottom:8px;}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 1024px){
+    main.layout{grid-template-columns:1fr;max-width:720px;}
+    aside.side{display:none;}
+    .bj{display:block;}
+  }
+
+  @media (max-width: 768px){
+    body{font-size:17px;}
+    h1.title{font-size:27px;}
+    .deck{font-size:16.5px;}
+    .steps{grid-template-columns:1fr;}
+    .testi-wrap{grid-template-columns:1fr;}
+    main.layout{padding:28px 20px 50px;}
+    .go span.gotxt{display:inline;}
+    .figure.portrait img{max-width:240px;}
+    .kom.reply{margin-left:24px;padding-left:12px;}
+  }
+
+  @media (max-width: 380px){
+    .wrap{padding:0 16px;}
+    h1.title{font-size:23px;}
+    .steps .step{padding:16px 14px;}
+    a.cta{padding:13px 20px;font-size:15px;}
+    .figure.portrait img{max-width:200px;}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="logo">Warta Bunda</div>
+  <div class="tagline">Kisah dan Kabar untuk Perempuan Indonesia</div>
+</header>
+
+<main class="layout">
+<article class="post">
+
+  <span class="eyebrow">Keuangan Rumah Tangga</span>
+  <h1 class="title">Delapan Tahun Menyimpan Emas, Tapi Gramnya Segitu-Gitu Saja — Sampai Suatu Malam Arisan Semua Berubah</h1>
+  <p class="deck">Cerita seorang ibu rumah tangga yang akhirnya paham kenapa emasnya "diam" selama bertahun-tahun, dan apa yang berbeda dari cara teman arisannya.</p>
+  <div class="meta">
+    <span>Oleh <b>Ratna W.</b></span>
+    <span>·</span>
+    <span>1 Agustus 2026, 08.42 WIB</span>
+    <span>·</span>
+    <span>8 menit baca</span>
+  </div>
+
+  <div class="figure">
+    <img src="img/hero.webp" width="1600" height="900" alt="Sejumlah ibu-ibu berkumpul dalam acara arisan rutin di lingkungan tempat tinggal" loading="eager">
+    <p class="cap">Suasana arisan rutin di lingkungan tempat tinggal, ilustrasi. (Ilustrasi)</p>
+  </div>
+
+  <p>Arisan bulan itu diadakan di rumah Susi. Kami sudah teman sejak anak-anak masih TK, sekarang anak-anak kami sudah pada SMA.</p>
+
+  <p>Sambil nunggu kocokan, obrolan kami muter ke mana-mana, seperti biasa. Sampai Susi angkat tangannya, gelangnya berkilau kena lampu ruang tamu.</p>
+
+  <p>"Ini baru, lho. Emasku udah kelipatan dari modal awal aku dulu," katanya, santai, sambil ketawa kecil.</p>
+
+  <div class="figure">
+    <img src="img/01-gelang-emas.webp" width="1200" height="800" alt="Perhiasan emas kerap disimpan sebagai bagian dari tabungan keluarga" loading="lazy">
+    <p class="cap">Perhiasan emas kerap disimpan sebagai bagian dari tabungan keluarga. (Ilustrasi)</p>
+  </div>
+
+  <p>Yang lain langsung nyahut, tanya-tanya, "Wah, kok bisa? Ikut apa, Sus?"</p>
+
+  <p>Susi cuma jawab, "Bukan ikut apa-apa, cuma diputer aja," terus obrolan pindah topik lagi, ke resep kue kering buat lebaran.</p>
+
+  <p>Saya ikutan senyum, ikutan ngangguk. Tapi tangan saya, yang lagi pegang gelas teh, entah kenapa jadi lebih erat pegangnya.</p>
+
+  <p>Karena saya juga nabung emas. Bertahun-tahun. Sedikit-sedikit, dari sisa uang belanja, dari untung jualan kue kering saya, dari THR suami tiap lebaran.</p>
+
+  <p>Malam itu, pulang dari arisan, saya buka kotak perhiasan di lemari. Duduk sendirian di kamar, timbang-timbang di kepala, kira-kira berapa gram sekarang, dibanding waktu saya mulai dulu.</p>
+
+  <div class="figure portrait">
+    <img src="img/02-malam-kamar.webp" width="800" height="1200" alt="Sejumlah warga masih menyimpan emas sebagai tabungan pribadi di rumah" loading="lazy">
+    <p class="cap">Sejumlah warga masih menyimpan emas sebagai tabungan pribadi di rumah. (Ilustrasi)</p>
+  </div>
+
+  <p>Angkanya naik, tapi nanggung. Kalau dihitung dari kenaikan harga per gram yang memang naik terus, jumlah gramnya sendiri nyaris nggak berubah.</p>
+
+  <p>Bertahun-tahun. Saya yang paling rajin nabung emas di antara teman-teman arisan. Tapi malam itu, Susi-lah yang gelangnya sudah ganti tiga kali.</p>
+
+  <p>Besoknya saya chat Susi, "Sus, serius nih, emas kamu diapain kok bisa gitu?"</p>
+
+  <p>Balasannya baru saya baca sore harinya, waktu saya lagi nunggu jemput anak sekolah. Dan setelah saya baca, semua yang saya pahami soal "nabung emas" selama ini, ternyata keliru.</p>
+
+  <p>Sebenarnya, malam arisan itu bukan yang pertama kali saya merasa seperti itu. Cuma yang paling kerasa.</p>
+
+  <p>Setahun lalu, di acara sekolah anak, saya ngobrol sama ibu lain yang usaha cateringnya berkembang pesat, katanya modal awalnya dari emas simpanan yang "diputer", bukan dijual habis. Saya cuma manggut-manggut waktu itu, nggak nanya lebih jauh, karena malu kalau ternyata itu hal yang semua orang udah tau kecuali saya.</p>
+
+  <p>Anak sulung saya, Bagas, sekarang kuliah semester tiga di luar kota. Tiap kali dia telepon minta tambahan buat kos atau buku, saya selalu bilang, "Iya, nanti Mama transfer." Tapi setelah telepon ditutup, saya sering duduk sendiri di dapur, mikir, kalau butuh dana besar mendadak, dari mana saya ambil, selain dari emas yang sama sekali belum pernah saya sentuh selain buat disimpan.</p>
+
+  <p>Usaha kue kering saya sendiri, sebenarnya sudah lima tahun jalan, tapi ya segitu-gitu aja. Beberapa kali saya kepikiran nambah modal, beli oven yang lebih besar, terima pesanan lebih banyak. Tapi tiap kali mikir dari mana modalnya, saya selalu mentok di jawaban yang sama: nunggu ada rezeki lebih dulu.</p>
+
+  <p>Suami saya, Mas Bowo, suatu malam nanya pelan, "Ma, tabungan kita gimana? Kalau ada apa-apa mendadak, kita siap nggak?"</p>
+
+  <p>Saya jawab, "Siap, Mas. Tenang aja." Padahal saya sendiri nggak yakin sama jawaban saya sendiri.</p>
+
+  <p>Yang bikin nggak nyaman itu bukan cuma soal angkanya. Tapi karena saya selama ini merasa, di antara ibu-ibu di keluarga besar dan di circle arisan, sayalah yang paling dipercaya soal urusan uang. Yang paling teliti nyimpen, paling disiplin nyisihin. Tapi kenyataannya, kedisiplinan itu nggak pernah berujung ke mana-mana.</p>
+
+  <p>Saya nggak pernah cerita rasa nggak nyaman ini ke siapa-siapa, apalagi ke Mas Bowo. Buat apa bikin dia mikir saya nggak becus jaga aset keluarga, sementara dari luar semuanya kelihatan baik-baik saja. Anak-anak sekolah lancar, dapur ngebul, usaha kue jalan meski kecil.</p>
+
+  <p>Tapi tiap malam, ada itung-itungan yang jalan sendiri di kepala saya, dan setiap kali saya hitung ulang, dada saya jadi sedikit sesak.</p>
+
+  <p>Jadi waktu Susi cerita gelangnya, itu bukan cuma soal iri sesaat. Itu kayak seseorang nyalain lampu di ruangan yang selama ini saya biarkan gelap, karena saya nggak berani lihat apa isinya.</p>
+
+  <div class="bj">
+    <p class="h">Baca Juga</p>
+    <ul>
+      <li><a href="#">Kenapa Toko Emas Jarang Cerita soal Cara Ini ke Pembeli Biasa</a></li>
+      <li><a href="#">5 Kesalahan Ibu Rumah Tangga Saat Menyimpan Emas di Rumah</a></li>
+    </ul>
+  </div>
+
+  <p>Sebelum saya cerita balasan Susi, saya harus jujur dulu. Bukan berarti saya nggak pernah coba apa-apa selain nyimpen emas begitu saja.</p>
+
+  <p>Dua tahun lalu, teman arisan yang lain ngajak ikut bisnis skincare, katanya modal kecil untung besar. Saya ikut, beli stok awal, tapi ternyata yang laku cuma ke sesama member, bukan ke pembeli baru. Modal saya nyangkut di stok yang nggak habis-habis, sampai sekarang masih menuh-menuhin lemari.</p>
+
+  <p>Saya juga pernah coba nabung di bank biasa, khusus, terpisah dari rekening harian. Niatnya bagus, tapi tiap kali ada kebutuhan mendadak, uangnya paling gampang diambil, ya dari situ. Setahun kemudian saya cek, saldo tabungan "khusus" itu malah lebih kecil dari waktu saya mulai.</p>
+
+  <p>Sempat juga kepikiran pinjam modal usaha ke koperasi simpan pinjam dekat rumah, buat nambah alat masak. Setelah dihitung-hitung sama Mas Bowo, bunganya ternyata berat, dan kami mengurungkan niat.</p>
+
+  <p>Yang paling bikin was-was, delapan bulan lalu, salah satu anggota arisan sendiri menawarkan "investasi emas digital", katanya untungnya dua kali lipat dalam beberapa bulan. Beberapa ibu di grup arisan sudah ikut setor. Saya sempat tergoda, sudah siapkan sebagian tabungan buat ikutan.</p>
+
+  <p>Untung Mas Bowo yang menahan. "Ma, coba dicek dulu izinnya ada nggak di OJK." Saya cek, ternyata belum terdaftar, dan tiga bulan kemudian aplikasi itu ditutup, beberapa ibu di grup arisan kehilangan uangnya, ada yang sampai menangis waktu cerita di grup.</p>
+
+  <p>Sejak itu saya jadi dua kali lebih waspada, tapi juga dua kali lebih pasrah. Saya pikir, sudahlah, emas ya disimpan saja seperti biasa, itu sudah cukup aman.</p>
+
+  <p>Sampai malam arisan itu, dan sampai saya baca balasan Susi.</p>
+
+  <p>Kalau bisnis titip jual stoknya nggak habis, tabungan khusus gampang kepake, pinjaman koperasi bunganya berat, dan investasi digital bisa bodong, lalu apa yang Susi lakukan ke emasnya, yang beda dari semua itu?</p>
+
+  <p>Sore itu, balasan Susi muncul di HP saya. "Aku juga awalnya nggak percaya, Na. Ini dari Bu Endang, pemilik toko emas langganan keluarga aku, kenal beliau dari ibu mertua dulu. Coba telepon aja, beliau jarang mau cerita ini, tapi karena aku yang minta, mau."</p>
+
+  <p>Ada nomor telepon di bawahnya.</p>
+
+  <p>Saya telepon sore itu juga, sambil nunggu adonan kue di oven. Suara di seberang lembut tapi tegas, khas ibu-ibu yang sudah biasa mengurus usaha sendiri. Bu Endang, 55 tahun, meneruskan toko emas keluarga suaminya sejak 25 tahun lalu.</p>
+
+  <div class="figure">
+    <img src="img/04-toko-emas.webp" width="1200" height="800" alt="Aktivitas di sebuah toko emas tradisional" loading="lazy">
+    <p class="cap">Aktivitas di sebuah toko emas tradisional. (Ilustrasi)</p>
+  </div>
+
+  <p>"Bu Ratna nabung emas sudah berapa lama?"</p>
+
+  <p>"Delapan tahun, Bu."</p>
+
+  <p>Beliau tertawa kecil. "Boleh saya jujur? Ini yang jarang saya ceritakan ke pembeli, karena toko juga untungnya kalau orang taunya cuma beli, simpan, tunggu harga naik."</p>
+
+  <p>Saya dengarkan baik-baik.</p>
+
+  <blockquote class="pull">
+    "Emas Ibu itu nggak ada yang salah. Yang salah itu caranya. Kalau adonan cuma didiamkan aja di mangkuk, tanpa pernah diuleni ulang, dia nggak akan mengembang, walau ditunggu semalaman. Emas itu sama, Bu. Kalau cuma disimpan, ya diam aja di situ, sampai kapan pun."
+    <span>— Bu Endang, pemilik toko emas keluarga</span>
+  </blockquote>
+
+  <p>"Yang bikin gram-nya bertambah bukan lama nyimpennya, tapi seberapa sering diputar, digerakkan lagi, dengan pola tertentu. Bukan dijual putus, bukan trading, saya nggak ngomongin itu. Ada caranya sendiri, sistemnya beda."</p>
+
+  <p>Saya jadi kepikiran bisnis skincare yang stoknya nyangkut, tabungan khusus yang gampang kepake, dan investasi digital yang hampir bikin rugi.</p>
+
+  <p>Semua itu ternyata bukan solusinya. Karena semua itu ada di luar emas saya, sementara masalahnya justru di dalam emas saya sendiri, yang delapan tahun ini cuma "didiamkan", bukan "diuleni ulang".</p>
+
+  <p>"Terus caranya gimana, Bu?"</p>
+
+  <p>"Itu yang mau saya ceritakan. Tapi Ibu paham dulu bedanya, baru nanti saya kasih tau caranya."</p>
+
+  <h2>Tiga Tahap yang Diajarkan Bu Endang</h2>
+
+  <p>"Begini, Bu, biar gampang," kata Bu Endang. "Ibu kan jualan kue kering. Coba bandingin, modal yang diputer terus buat bahan, dijual, untungnya dibeliin bahan lagi, itu lebih cepat berkembang dibanding modal yang cuma disimpan di celengan, kan?"</p>
+
+  <p>"Iya, Bu, betul."</p>
+
+  <p>"Emas sama persis. Bedanya, kita nggak jual putus kayak dagangan. Kita cuma putar sebagian kecil, secara berkala, pakai pola tertentu. Ibu nggak perlu jual semua emas simpanan utama."</p>
+
+  <p>"Polanya gimana, Bu?"</p>
+
+  <p>"Ada tiga tahap."</p>
+
+  <div class="steps">
+    <div class="step">
+      <div class="n">1</div>
+      <h4>Menyisihkan</h4>
+      <p>Sebagian kecil saja, terpisah dari emas simpanan utama, khusus buat diputar.</p>
+    </div>
+    <div class="step">
+      <div class="n">2</div>
+      <h4>Konversi Bertahap</h4>
+      <p>Digerakkan lewat siklus tertentu, bukan ditahan nunggu harga naik doang.</p>
+    </div>
+    <div class="step">
+      <div class="n">3</div>
+      <h4>Konsisten Tiap Bulan</h4>
+      <p>Dijalankan rutin tiap bulan, bukan sekali dua kali lalu berhenti.</p>
+    </div>
+  </div>
+
+  <p>"Banyak ibu-ibu yang cuma jalanin satu dari tiga itu. Ada yang rajin menyisihkan tapi nggak pernah diputar, ya balik lagi jadi simpanan diam. Ada yang coba putar tapi nggak konsisten, jalan sebulan, berhenti tiga bulan, hasilnya nggak kerasa. Harus tiga-tiganya jalan bersamaan."</p>
+
+  <p>Saya tanya, dari pengalaman beliau mendampingi pelanggan, biasanya bertambah berapa.</p>
+
+  <p>"Beda-beda tergantung modal awal dan konsistensinya, Bu. Tapi rata-rata ibu-ibu yang saya dampingi dan jalankan rutin, dalam sebulan bisa bertambah delapan sampai lima belas gram, dari modal yang mereka sisihkan, di luar emas simpanan utama. Itu di luar kenaikan harga pasar, murni dari cara memutarnya."</p>
+
+  <p>"Ini nggak diajarkan di mana-mana, Bu, apalagi di aplikasi-aplikasi itu. Saya belajar dari almarhum ibu mertua saya, puluhan tahun lalu. Sekarang saya tuliskan semua caranya, biar nggak hilang. Nanti saya kirimkan ke Ibu."</p>
+
+  <p>Saya nggak langsung percaya penuh. Apalagi setelah hampir kena investasi bodong delapan bulan lalu, saya jadi lebih hati-hati sama apa pun yang berhubungan dengan uang.</p>
+
+  <p>Jadi saya coba pelan-pelan. Bukan dari emas simpanan utama, saya sisihkan sebagian kecil saja dulu, sesuai tiga tahap dari Bu Endang. Kalau ternyata tidak berhasil, kerugiannya tidak akan berat.</p>
+
+  <p>Bulan pertama, jujur, hasilnya belum seberapa. Saya jalankan tiga tahapnya, tapi masih ragu, masih menunggu ada yang meleset seperti pengalaman-pengalaman sebelumnya. Saya belum cerita ke siapa pun, termasuk Mas Bowo.</p>
+
+  <p>Bulan kedua, saya cek ulang catatan saya sendiri. Gramnya bertambah, kecil, tapi nyata. Saya hitung terpisah dari kenaikan harga pasar, dan memang murni dari cara memutarnya.</p>
+
+  <p>Bulan ketiga, saya mulai lebih konsisten, dan penambahannya mulai terasa. Tapi tetap belum berani cerita, takut kalau ini cuma kebetulan.</p>
+
+  <p>Sampai suatu malam, Mas Bowo yang nanya duluan, sambil kami beres-beres dapur setelah anak-anak tidur. "Ma, akhir-akhir ini kok kelihatan lebih tenang ya. Biasanya kalau ditanya soal tabungan suka agak defensif, sekarang kayak lebih yakin aja."</p>
+
+  <div class="figure portrait">
+    <img src="img/06-dapur-malam.webp" width="800" height="1200" alt="Ilustrasi keseharian rumah tangga di malam hari" loading="lazy">
+    <p class="cap">Ilustrasi keseharian rumah tangga di malam hari. (Ilustrasi)</p>
+  </div>
+
+  <p>Saya baru cerita semuanya malam itu. Soal Susi, soal Bu Endang, soal tiga bulan saya diam-diam menjalankan ini sendiri.</p>
+
+  <p>Beliau diam sebentar, lalu bilang, "Kenapa nggak cerita dari awal? Aku kira Mama ada masalah lain."</p>
+
+  <p>Itu yang paling mengena buat saya. Selama ini saya kira saya sedang melindungi keluarga dari kekhawatiran. Padahal saya cuma membuat mereka khawatir dengan cara lain.</p>
+
+  <p>Bulan-bulan berikutnya saya jalan terus. Sampai akhir tahun, saya akhirnya berani nambah modal usaha kue kering saya, beli oven yang lebih besar, terima pesanan lebih banyak untuk musim lebaran, dari hasil putaran ini, tanpa harus mengusik emas simpanan utama yang dari dulu saya jaga.</p>
+
+  <p>Arisan bulan berikutnya, saya duduk di sebelah Susi lagi. Kali ini saya yang cerita duluan.</p>
+
+  <p>Dia dengarkan, terus tersenyum. "Nah, gitu dong, Na. Sekarang kamu juga yang jadi rujukan ibu-ibu lain."</p>
+
+  <p><em>Kalau Ibu sekarang sedang merasa seperti saya dulu, mungkin ini saatnya cari tahu polanya juga.</em></p>
+
+  <div class="cta-wrap">
+    <a href="product.html" class="cta">Pelajari Sistem yang Dipakai Bu Endang →</a>
+  </div>
+
+  <div class="bj">
+    <p class="h">Baca Juga</p>
+    <ul>
+      <li><a href="#">Viral di Grup Arisan: Cerita Emas yang "Nggak Pernah Nambah" Selama Bertahun-tahun</a></li>
+      <li><a href="#">OJK Ingatkan Warga Waspada Investasi Emas Digital Berkedok Untung Besar</a></li>
+    </ul>
+  </div>
+
+  <h2>Saya Bukan Satu-Satunya</h2>
+
+  <p>Setelah saya cerita pengalaman ini ke beberapa teman arisan, beberapa dari mereka coba juga, dan cerita balik ke saya.</p>
+
+  <div class="testi-wrap">
+    <div class="testi-card">
+      <p class="q">"Saya kira sistem begini butuh modal besar dulu baru terasa. Ternyata saya mulai dari yang kecil banget, dari sisa uang belanja. Yang penting konsisten, bukan besar modalnya."</p>
+      <p class="who">Dewi, 29 tahun — ibu muda dengan satu anak balita</p>
+    </div>
+    <div class="testi-card">
+      <p class="q">"Suami saya awalnya yang paling curiga ini sama kayak investasi bodong yang di berita. Saya coba diam-diam dulu, modalnya kecil kok. Enam bulan jalan, suami saya malah yang sekarang ikut ngingetin saya biar rutin."</p>
+      <p class="who">Ibu Yuli, 52 tahun — ibu dua anak remaja</p>
+    </div>
+    <div class="testi-card">
+      <p class="q">"Saya kira sistem begini cuma buat yang masih muda, yang ngerti macam-macam aplikasi. Ternyata saya yang sudah nenek-nenek ini pun bisa jalankan, tidak ribet. Yang penting rutin, bukan yang pintar teknologi."</p>
+      <p class="who">Ibu Tuti, 61 tahun — sudah punya cucu</p>
+    </div>
+  </div>
+
+  <h3>Yang Mungkin Ibu Tanyakan</h3>
+
+  <div class="faq">
+    <div class="qa">
+      <p class="q">Apakah ini semacam trading atau saham?</p>
+      <p class="a">Bukan. Tidak ada pantau harga harian, tidak ada grafik yang harus dicek. Bu Endang sendiri paling menghindari istilah trading.</p>
+    </div>
+    <div class="qa">
+      <p class="q">Suami saya harus tahu dan setuju dulu?</p>
+      <p class="a">Sangat disarankan didiskusikan bersama, karena ini menyangkut aset keluarga. Tapi seperti pengalaman Ibu Yuli, banyak yang mulai duluan, baru ceritakan setelah terlihat hasilnya.</p>
+    </div>
+    <div class="qa">
+      <p class="q">Modal saya kecil, apakah tetap bisa?</p>
+      <p class="a">Bisa. Yang menentukan hasilnya bukan besar modal awal, tapi konsistensi menjalankan tiga tahapnya, seperti Dewi.</p>
+    </div>
+    <div class="qa">
+      <p class="q">Saya sudah berumur, apakah masih relevan?</p>
+      <p class="a">Justru banyak yang memulai di usia segini, seperti Ibu Tuti.</p>
+    </div>
+    <div class="qa">
+      <p class="q">Kenapa baru sekarang ada yang menceritakan ini?</p>
+      <p class="a">Kata Bu Endang sendiri, kebanyakan toko emas justru untung dari orang yang jual-beli terus-menerus tanpa sistem. Sistem yang membuat gram bertambah stabil, tidak selalu sejalan dengan untung toko.</p>
+    </div>
+  </div>
+
+  <div class="cta-wrap">
+    <a href="product.html" class="cta">Pelajari Sistem yang Dipakai Bu Endang →</a>
+  </div>
+
+  <h2>Kalau Ibu Bertanya Berapa Biayanya</h2>
+
+  <p>Sebelum saya jawab, saya mau cerita dulu total yang sudah saya keluarkan selama delapan tahun mencoba "membenarkan" tabungan saya.</p>
+
+  <p>Stok skincare yang nyangkut, sekitar dua juta lima ratus ribu. Modal tabungan khusus yang habis kepakai sebelum sempat berkembang, sulit dihitung persis tapi lebih dari tiga juta. Belum termasuk waktu dan pikiran saya mencoba berbagai cara sendiri, dan hampir hilangnya sebagian tabungan ke aplikasi investasi bodong yang untung Mas Bowo cegah.</p>
+
+  <p>Kalau ditotal, lebih dari lima juta rupiah, dan delapan tahun waktu, saya habiskan untuk cara-cara yang ternyata salah tempat.</p>
+
+  <p>Bu Endang sendiri, kalau Ibu ingin konsultasi langsung di tokonya, biasanya dikenakan biaya jasa, karena waktu beliau terbatas. Tapi karena saya yang meminta, dan karena beliau juga ingin lebih banyak ibu seperti saya tidak terjebak cerita yang sama, beliau setuju menuliskan semuanya, lengkap dengan panduan tiga tahapnya, menjadi satu paket yang bisa dipelajari sendiri di rumah, sambil momong anak atau sambil nunggu adonan kue mengembang.</p>
+
+  <p>Paketnya bukan cuma satu ebook. Ada panduan utama sistem tiga tahap tadi, ditambah tiga panduan pendamping lain yang beliau tulis bersama, soal langkah tujuh hari pertama, soal cara memulai dari modal kecil, sampai pendekatan yang sesuai kaidah syariah bagi yang mencari itu.</p>
+
+  <div class="figure" style="max-width:320px;margin-left:auto;margin-right:auto;">
+    <img src="img/mockup-ebook.webp" width="960" height="1200" alt="Mockup panduan Ternak Emas" loading="lazy">
+  </div>
+
+  <p>Semua itu harganya jauh di bawah biaya konsultasi langsung, jauh di bawah kerugian saya di stok skincare, apalagi dibanding hampir hilangnya tabungan saya ke aplikasi bodong itu. Harganya <b>Rp147.000</b>. Sekali bayar, akses langsung, bisa dipelajari kapan saja.</p>
+
+  <p>Satu hal yang perlu Ibu tahu, halaman ini bukan halaman toko resmi. Ini cerita pribadi saya, dan Bu Endang hanya sanggup menjawab pertanyaan langsung dari pembaca dalam jumlah terbatas tiap bulan, karena beliau masih menjalankan toko juga. Jadi kalau memang tertarik, sebaiknya jangan ditunda terlalu lama.</p>
+
+  <div class="cta-wrap">
+    <a href="product.html" class="cta">Dapatkan Paketnya — Rp147.000 →</a>
+  </div>
+
+  <h2>Sekarang Tinggal Dua Pilihan</h2>
+
+  <p>Pilihan pertama, tutup halaman ini. Emas tetap seperti sekarang, tersimpan rapi di kotak, tapi jumlahnya begitu saja lagi tahun depan. Pertanyaan soal modal usaha yang tidak pernah bertambah, dana buat kebutuhan anak yang mendadak, dan rasa ingin dianggap capable menjaga keuangan keluarga, semua itu tetap jadi hitungan yang berjalan sendiri di kepala tiap malam.</p>
+
+  <p>Pilihan kedua, pelajari panduannya, coba jalankan tiga tahapnya pelan-pelan, sama seperti saya dulu.</p>
+
+  <p>Saya tidak tahu cerita Ibu persis seperti apa. Tapi kalau ada bagian dari tulisan ini yang terasa dekat, mungkin ini saatnya.</p>
+
+  <div class="cta-wrap">
+    <a href="product.html" class="cta">Pelajari Panduannya Sekarang →</a>
+  </div>
+
+  <section class="komlist" id="komentar">
+    <h2>128 Komentar</h2>
+
+    <div class="kom">
+      <div class="avt">M</div>
+      <div class="kbody">
+        <p class="kname">Maya R.<span class="ktime">1 minggu lalu</span></p>
+        <p class="ktext">Ada yang sudah coba? Masih ragu-ragu nih.</p>
+        <p class="klike">👍 3</p>
+      </div>
+    </div>
+
+    <div class="kom reply">
+      <div class="avt">I</div>
+      <div class="kbody">
+        <p class="kname">Indah S.<span class="ktime">6 hari lalu</span></p>
+        <p class="ktext">Aku juga awalnya ragu-ragu Mbak, tp coba mulai kecil-kecilan aja. Bulan pertama emang belum kerasa, tp abis itu mulai keliatan nambah. Suami aku yg tadinya skeptis malah sekarang ikut nanya-nanya.</p>
+        <p class="klike">👍 9</p>
+      </div>
+    </div>
+
+    <div class="kom">
+      <div class="avt">R</div>
+      <div class="kbody">
+        <p class="kname">Rina K.<span class="ktime">6 hari lalu</span></p>
+        <p class="ktext">Prosesnya bagaimana setelah bayar? Langsung bisa diakses?</p>
+        <p class="klike">👍 5</p>
+      </div>
+    </div>
+
+    <div class="kom reply">
+      <div class="avt">R</div>
+      <div class="kbody">
+        <p class="kname">Ratna W.<span class="ktime">5 hari lalu</span></p>
+        <p class="ktext">Iya Bu, langsung dikirim ke email, saya baca malam itu juga.</p>
+        <p class="klike">👍 12</p>
+      </div>
+    </div>
+
+    <div class="kom">
+      <div class="avt">W</div>
+      <div class="kbody">
+        <p class="kname">Wulandari<span class="ktime">4 hari lalu</span></p>
+        <p class="ktext">Saya beli awal bulan, sekarang malah ada bonus tambahan buat pembeli baru? Yang beli duluan kok tidak dapat, agak kurang adil sih. Tapi isinya memang sepadan.</p>
+        <p class="klike">👍 7</p>
+      </div>
+    </div>
+
+    <div class="kom">
+      <div class="avt">N</div>
+      <div class="kbody">
+        <p class="kname">Novi H.<span class="ktime">3 hari lalu</span></p>
+        <p class="ktext">Baca ini pas lagi nyariin cara nambah modal usaha kecil2an. Kebetulan banget timingnya.</p>
+        <p class="klike">👍 4</p>
+      </div>
+    </div>
+
+    <div class="kom">
+      <div class="avt">F</div>
+      <div class="kbody">
+        <p class="kname">Fitri A.<span class="ktime">2 hari lalu</span></p>
+        <p class="ktext">Awalnya beli buat saya sendiri, eh kepikiran ibu saya juga masih menyimpan emas dari zaman muda tanpa pernah diapa-apakan. Saya belikan juga satu untuk beliau.</p>
+        <p class="klike">👍 15</p>
+      </div>
+    </div>
+
+    <div class="kom">
+      <div class="avt">S</div>
+      <div class="kbody">
+        <p class="kname">Siti R.<span class="ktime">1 hari lalu</span></p>
+        <p class="ktext">Aku share ke grup arisan RT, semoga yg lain juga baca sampai habis wkwk.</p>
+        <p class="klike">👍 2</p>
+      </div>
+    </div>
+  </section>
+
+</article>
+
+<aside class="side">
+  <h2>Berita Lainnya</h2>
+  <ul class="pop-list">
+    <li><a href="#" class="pop">Kenapa Toko Emas Jarang Cerita soal Cara Ini ke Pembeli Biasa</a></li>
+    <li><a href="#" class="pop">Viral di Grup Arisan: Cerita Emas yang "Nggak Pernah Nambah" Selama Bertahun-tahun</a></li>
+    <li><a href="#" class="pop">5 Kesalahan Ibu Rumah Tangga Saat Menyimpan Emas di Rumah</a></li>
+    <li><a href="#" class="pop">OJK Ingatkan Warga Waspada Investasi Emas Digital Berkedok Untung Besar</a></li>
+    <li><a href="#" class="pop">Kisah Ibu Muda Bangun Usaha Katering Bermodal Emas Simpanan Keluarga</a></li>
+  </ul>
+</aside>
+</main>
+
+<footer class="site-foot">
+  <div class="flogo">Warta Bunda</div>
+  <div>&copy; 2026 Warta Bunda. Seluruh hak cipta dilindungi.</div>
+</footer>
+
+<div class="go">
+  <span class="gotxt">Sistem yang dipakai Bu Endang</span>
+  <a href="product.html" class="gocta">Pelajari Sistem Bu Endang →</a>
+  <button class="x" aria-label="Tutup">&times;</button>
+</div>
+
+<script>
+(function(){
+  var ctas = document.querySelectorAll('article.post a.cta');
+  var firstCta = ctas.length ? ctas[0] : null;
+  var go = document.querySelector('.go');
+  var komSection = document.querySelector('.komlist');
+  var closeBtn = document.querySelector('.go .x');
+  var closed = false;
+
+  try { closed = sessionStorage.getItem('wbGoClosed') === '1'; } catch(e) {}
+
+  if (firstCta && go && !closed) {
+    var ctaObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (!closed) {
+          if (entry.boundingClientRect.top < 0) {
+            go.classList.add('show');
+          } else {
+            go.classList.remove('show');
+          }
+        }
+      });
+    }, { threshold: 0 });
+    ctaObserver.observe(firstCta);
+  }
+
+  if (komSection && go) {
+    var komObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          go.classList.add('hide-in-comments');
+        } else {
+          go.classList.remove('hide-in-comments');
+        }
+      });
+    }, { threshold: 0 });
+    komObserver.observe(komSection);
+  }
+
+  if (closeBtn && go) {
+    closeBtn.addEventListener('click', function(){
+      closed = true;
+      go.classList.remove('show');
+      go.classList.add('closed');
+      try { sessionStorage.setItem('wbGoClosed', '1'); } catch(e) {}
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
